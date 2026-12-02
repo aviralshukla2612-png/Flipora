@@ -1,0 +1,241 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&amp;family=Inter:wght@600;700&amp;display=swap');
+    text { font-family: 'Poppins', -apple-system, sans-serif; }
+    .label { font-family: 'Inter', sans-serif; font-weight: 600; }
+  </style>
+
+  <!-- Background Canvas -->
+  <rect width="1920" height="1080" fill="#061524"/>
+
+  <!-- Title Header -->
+  <g id="Header_Spec">
+    <rect x="60" y="40" width="1800" height="90" rx="16" fill="#0A2540" stroke="#17426D" stroke-width="2"/>
+    <text x="90" y="95" fill="#FFFFFF" font-size="32" font-weight="900" letter-spacing="1">FLIPORA — MASTER PLAYING CARD SYSTEM</text>
+    <rect x="790" y="68" width="180" height="32" rx="16" fill="#F5C842"/>
+    <text x="880" y="90" fill="#0A2540" font-size="14" font-weight="800" text-anchor="middle">OFFICIAL TOKENS</text>
+    <text x="1780" y="92" fill="#00B8D9" font-size="14" font-weight="700" text-anchor="end" class="label">Reference: 96 × 134 px • Radius: 12 px</text>
+  </g>
+
+  <!-- ================= RED SUIT (Y: 160) ================= -->
+  <g id="Suit_Red">
+    <rect x="60" y="160" width="1800" height="160" rx="16" fill="#0A2540" stroke="#D83E48" stroke-width="2" stroke-opacity="0.4"/>
+    <text x="85" y="250" fill="#D83E48" font-size="20" font-weight="900">RED</text>
+    
+    <!-- Red 0 -->
+    <g id="Card_Red_0" transform="translate(160, 175)">
+      <rect width="96" height="134" rx="12" fill="#D83E48"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <ellipse cx="48" cy="67" rx="26" ry="34" fill="white"/>
+      <text x="48" y="78" fill="#D83E48" font-size="32" font-weight="900" text-anchor="middle">0</text>
+      <text x="14" y="24" fill="white" font-size="14" font-weight="900" text-anchor="middle">0</text>
+      <text x="82" y="120" fill="white" font-size="14" font-weight="900" text-anchor="middle" transform="rotate(180 82 120)">0</text>
+    </g>
+    <!-- Red 1 -->
+    <g id="Card_Red_1" transform="translate(275, 175)">
+      <rect width="96" height="134" rx="12" fill="#D83E48"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <ellipse cx="48" cy="67" rx="26" ry="34" fill="white"/>
+      <text x="48" y="78" fill="#D83E48" font-size="32" font-weight="900" text-anchor="middle">1</text>
+      <text x="14" y="24" fill="white" font-size="14" font-weight="900" text-anchor="middle">1</text>
+      <text x="82" y="120" fill="white" font-size="14" font-weight="900" text-anchor="middle" transform="rotate(180 82 120)">1</text>
+    </g>
+    <!-- Red 2 -->
+    <g id="Card_Red_2" transform="translate(390, 175)">
+      <rect width="96" height="134" rx="12" fill="#D83E48"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <ellipse cx="48" cy="67" rx="26" ry="34" fill="white"/>
+      <text x="48" y="78" fill="#D83E48" font-size="32" font-weight="900" text-anchor="middle">2</text>
+      <text x="14" y="24" fill="white" font-size="14" font-weight="900" text-anchor="middle">2</text>
+      <text x="82" y="120" fill="white" font-size="14" font-weight="900" text-anchor="middle" transform="rotate(180 82 120)">2</text>
+    </g>
+    <!-- Red 3 -->
+    <g id="Card_Red_3" transform="translate(505, 175)">
+      <rect width="96" height="134" rx="12" fill="#D83E48"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <ellipse cx="48" cy="67" rx="26" ry="34" fill="white"/>
+      <text x="48" y="78" fill="#D83E48" font-size="32" font-weight="900" text-anchor="middle">3</text>
+      <text x="14" y="24" fill="white" font-size="14" font-weight="900" text-anchor="middle">3</text>
+      <text x="82" y="120" fill="white" font-size="14" font-weight="900" text-anchor="middle" transform="rotate(180 82 120)">3</text>
+    </g>
+    <!-- Red 4 -->
+    <g id="Card_Red_4" transform="translate(620, 175)">
+      <rect width="96" height="134" rx="12" fill="#D83E48"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <ellipse cx="48" cy="67" rx="26" ry="34" fill="white"/>
+      <text x="48" y="78" fill="#D83E48" font-size="32" font-weight="900" text-anchor="middle">4</text>
+      <text x="14" y="24" fill="white" font-size="14" font-weight="900" text-anchor="middle">4</text>
+      <text x="82" y="120" fill="white" font-size="14" font-weight="900" text-anchor="middle" transform="rotate(180 82 120)">4</text>
+    </g>
+    <!-- Red 5 -->
+    <g id="Card_Red_5" transform="translate(735, 175)">
+      <rect width="96" height="134" rx="12" fill="#D83E48"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <ellipse cx="48" cy="67" rx="26" ry="34" fill="white"/>
+      <text x="48" y="78" fill="#D83E48" font-size="32" font-weight="900" text-anchor="middle">5</text>
+      <text x="14" y="24" fill="white" font-size="14" font-weight="900" text-anchor="middle">5</text>
+      <text x="82" y="120" fill="white" font-size="14" font-weight="900" text-anchor="middle" transform="rotate(180 82 120)">5</text>
+    </g>
+    <!-- Red 6 -->
+    <g id="Card_Red_6" transform="translate(850, 175)">
+      <rect width="96" height="134" rx="12" fill="#D83E48"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <ellipse cx="48" cy="67" rx="26" ry="34" fill="white"/>
+      <text x="48" y="78" fill="#D83E48" font-size="32" font-weight="900" text-anchor="middle">6</text>
+      <text x="14" y="24" fill="white" font-size="14" font-weight="900" text-anchor="middle">6</text>
+      <text x="82" y="120" fill="white" font-size="14" font-weight="900" text-anchor="middle" transform="rotate(180 82 120)">6</text>
+    </g>
+    <!-- Red 7 -->
+    <g id="Card_Red_7" transform="translate(965, 175)">
+      <rect width="96" height="134" rx="12" fill="#D83E48"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <ellipse cx="48" cy="67" rx="26" ry="34" fill="white"/>
+      <text x="48" y="78" fill="#D83E48" font-size="32" font-weight="900" text-anchor="middle">7</text>
+      <text x="14" y="24" fill="white" font-size="14" font-weight="900" text-anchor="middle">7</text>
+      <text x="82" y="120" fill="white" font-size="14" font-weight="900" text-anchor="middle" transform="rotate(180 82 120)">7</text>
+    </g>
+    <!-- Red 8 -->
+    <g id="Card_Red_8" transform="translate(1080, 175)">
+      <rect width="96" height="134" rx="12" fill="#D83E48"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <ellipse cx="48" cy="67" rx="26" ry="34" fill="white"/>
+      <text x="48" y="78" fill="#D83E48" font-size="32" font-weight="900" text-anchor="middle">8</text>
+      <text x="14" y="24" fill="white" font-size="14" font-weight="900" text-anchor="middle">8</text>
+      <text x="82" y="120" fill="white" font-size="14" font-weight="900" text-anchor="middle" transform="rotate(180 82 120)">8</text>
+    </g>
+    <!-- Red 9 -->
+    <g id="Card_Red_9" transform="translate(1195, 175)">
+      <rect width="96" height="134" rx="12" fill="#D83E48"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <ellipse cx="48" cy="67" rx="26" ry="34" fill="white"/>
+      <text x="48" y="78" fill="#D83E48" font-size="32" font-weight="900" text-anchor="middle">9</text>
+      <text x="14" y="24" fill="white" font-size="14" font-weight="900" text-anchor="middle">9</text>
+      <text x="82" y="120" fill="white" font-size="14" font-weight="900" text-anchor="middle" transform="rotate(180 82 120)">9</text>
+    </g>
+    <!-- Red +2 -->
+    <g id="Card_Red_Draw2" transform="translate(1310, 175)">
+      <rect width="96" height="134" rx="12" fill="#D83E48"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <ellipse cx="48" cy="67" rx="26" ry="34" fill="white"/>
+      <text x="48" y="76" fill="#D83E48" font-size="24" font-weight="900" text-anchor="middle">+2</text>
+      <text x="14" y="24" fill="white" font-size="13" font-weight="900" text-anchor="middle">+2</text>
+      <text x="82" y="120" fill="white" font-size="13" font-weight="900" text-anchor="middle" transform="rotate(180 82 120)">+2</text>
+    </g>
+    <!-- Red Skip -->
+    <g id="Card_Red_Skip" transform="translate(1425, 175)">
+      <rect width="96" height="134" rx="12" fill="#D83E48"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <ellipse cx="48" cy="67" rx="26" ry="34" fill="white"/>
+      <circle cx="48" cy="67" r="16" stroke="#D83E48" stroke-width="5" fill="none"/>
+      <line x1="36" y1="55" x2="60" y2="79" stroke="#D83E48" stroke-width="5"/>
+      <circle cx="14" cy="20" r="6" stroke="white" stroke-width="2" fill="none"/>
+      <line x1="9" y1="15" x2="19" y2="25" stroke="white" stroke-width="2"/>
+    </g>
+    <!-- Red Reverse -->
+    <g id="Card_Red_Reverse" transform="translate(1540, 175)">
+      <rect width="96" height="134" rx="12" fill="#D83E48"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <ellipse cx="48" cy="67" rx="26" ry="34" fill="white"/>
+      <text x="48" y="76" fill="#D83E48" font-size="28" font-weight="900" text-anchor="middle">⇄</text>
+      <text x="14" y="24" fill="white" font-size="16" font-weight="900" text-anchor="middle">⇄</text>
+    </g>
+    <!-- FLIPORA Card Back -->
+    <g id="Card_Back" transform="translate(1655, 175)">
+      <rect width="96" height="134" rx="12" fill="#0A2540"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="#F5C842" stroke-width="3"/>
+      <rect x="7" y="7" width="82" height="120" rx="7" stroke="#F5C842" stroke-width="1" stroke-opacity="0.4"/>
+      <text x="48" y="68" fill="#F5C842" font-size="12" font-weight="900" letter-spacing="1" text-anchor="middle">FLIPORA</text>
+      <polygon points="48,38 52,48 62,48 54,54 57,64 48,58 39,64 42,54 34,48 44,48" fill="#F5C842"/>
+    </g>
+  </g>
+
+  <!-- ================= YELLOW SUIT (Y: 340) ================= -->
+  <g id="Suit_Yellow">
+    <rect x="60" y="340" width="1800" height="160" rx="16" fill="#0A2540" stroke="#E5BB2C" stroke-width="2" stroke-opacity="0.4"/>
+    <text x="75" y="430" fill="#E5BB2C" font-size="18" font-weight="900">YELLOW</text>
+    
+    <!-- Repeat cards for Yellow -->
+    <!-- 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, +2, Skip, Rev -->
+    <g id="Card_Yellow_7" transform="translate(965, 355)">
+      <rect width="96" height="134" rx="12" fill="#E5BB2C"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <ellipse cx="48" cy="67" rx="26" ry="34" fill="white"/>
+      <text x="48" y="78" fill="#0A2540" font-size="32" font-weight="900" text-anchor="middle">7</text>
+      <text x="14" y="24" fill="#0A2540" font-size="14" font-weight="900" text-anchor="middle">7</text>
+      <text x="82" y="120" fill="#0A2540" font-size="14" font-weight="900" text-anchor="middle" transform="rotate(180 82 120)">7</text>
+    </g>
+    <!-- Yellow +2 -->
+    <g id="Card_Yellow_Draw2" transform="translate(1310, 355)">
+      <rect width="96" height="134" rx="12" fill="#E5BB2C"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <ellipse cx="48" cy="67" rx="26" ry="34" fill="white"/>
+      <text x="48" y="76" fill="#0A2540" font-size="24" font-weight="900" text-anchor="middle">+2</text>
+      <text x="14" y="24" fill="#0A2540" font-size="13" font-weight="900" text-anchor="middle">+2</text>
+    </g>
+    <!-- Wild Draw Four (+4) -->
+    <g id="Card_Wild_Draw4" transform="translate(1655, 355)">
+      <rect width="96" height="134" rx="12" fill="#0A2540"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <!-- 4 color quadrant center -->
+      <path d="M26,45 L48,45 L48,67 L26,67 Z" fill="#D83E48"/>
+      <path d="M48,45 L70,45 L70,67 L48,67 Z" fill="#2876D5"/>
+      <path d="M26,67 L48,67 L48,89 L26,89 Z" fill="#E5BB2C"/>
+      <path d="M48,67 L70,67 L70,89 L48,89 Z" fill="#269A69"/>
+      <text x="48" y="112" fill="#FFFFFF" font-size="18" font-weight="900" text-anchor="middle">+4</text>
+      <text x="14" y="24" fill="white" font-size="13" font-weight="900" text-anchor="middle">+4</text>
+    </g>
+  </g>
+
+  <!-- ================= GREEN SUIT (Y: 520) ================= -->
+  <g id="Suit_Green">
+    <rect x="60" y="520" width="1800" height="160" rx="16" fill="#0A2540" stroke="#269A69" stroke-width="2" stroke-opacity="0.4"/>
+    <text x="80" y="610" fill="#269A69" font-size="18" font-weight="900">GREEN</text>
+
+    <!-- Green 3 -->
+    <g id="Card_Green_3" transform="translate(505, 535)">
+      <rect width="96" height="134" rx="12" fill="#269A69"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <ellipse cx="48" cy="67" rx="26" ry="34" fill="white"/>
+      <text x="48" y="78" fill="#269A69" font-size="32" font-weight="900" text-anchor="middle">3</text>
+      <text x="14" y="24" fill="white" font-size="14" font-weight="900" text-anchor="middle">3</text>
+      <text x="82" y="120" fill="white" font-size="14" font-weight="900" text-anchor="middle" transform="rotate(180 82 120)">3</text>
+    </g>
+  </g>
+
+  <!-- ================= BLUE SUIT (Y: 700) ================= -->
+  <g id="Suit_Blue">
+    <rect x="60" y="700" width="1800" height="160" rx="16" fill="#0A2540" stroke="#2876D5" stroke-width="2" stroke-opacity="0.4"/>
+    <text x="85" y="790" fill="#2876D5" font-size="18" font-weight="900">BLUE</text>
+
+    <!-- Blue 9 -->
+    <g id="Card_Blue_9" transform="translate(1195, 715)">
+      <rect width="96" height="134" rx="12" fill="#2876D5"/>
+      <rect x="3" y="3" width="90" height="128" rx="9" stroke="white" stroke-width="2" stroke-opacity="0.8"/>
+      <ellipse cx="48" cy="67" rx="26" ry="34" fill="white"/>
+      <text x="48" y="78" fill="#2876D5" font-size="32" font-weight="900" text-anchor="middle">9</text>
+      <text x="14" y="24" fill="white" font-size="14" font-weight="900" text-anchor="middle">9</text>
+      <text x="82" y="120" fill="white" font-size="14" font-weight="900" text-anchor="middle" transform="rotate(180 82 120)">9</text>
+    </g>
+  </g>
+
+  <!-- Footer Tokens & Safe Area Legend -->
+  <g id="Footer_Tokens" transform="translate(60, 880)">
+    <rect width="1800" height="160" rx="16" fill="#0A2540" stroke="#17426D" stroke-width="2"/>
+    <text x="40" y="45" fill="#FFFFFF" font-size="18" font-weight="800">APPROVED BRAND COLOR SYSTEM</text>
+    
+    <rect x="40" y="65" width="130" height="50" rx="8" fill="#0A2540" stroke="#00B8D9" stroke-width="2"/>
+    <text x="50" y="95" fill="white" font-size="12" font-weight="700">Deep Navy #0A2540</text>
+
+    <rect x="190" y="65" width="130" height="50" rx="8" fill="#0676C8"/>
+    <text x="200" y="95" fill="white" font-size="12" font-weight="700">Royal Blue #0676C8</text>
+
+    <rect x="340" y="65" width="130" height="50" rx="8" fill="#00B8D9"/>
+    <text x="350" y="95" fill="#0A2540" font-size="12" font-weight="700">Cyan #00B8D9</text>
+
+    <rect x="490" y="65" width="130" height="50" rx="8" fill="#F5C842"/>
+    <text x="500" y="95" fill="#0A2540" font-size="12" font-weight="700">Gold #F5C842</text>
+
+    <rect x="640" y="65" width="130" height="50" rx="8" fill="#1D9B55"/>
+    <text x="650" y="95" fill="white" font-size="12" font-weight="700">Emerald #1D9B55</text>
+  </g>
+</svg>

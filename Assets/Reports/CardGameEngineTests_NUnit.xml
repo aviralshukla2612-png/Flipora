@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="1" name="FLIPORA Card Game Engine Tests" total="98" passed="98" failed="0" skipped="0" result="Passed">
+  <test-suite type="TestSuite" name="Flipora.Gameplay" total="98" passed="98" failed="0" skipped="0" result="Passed">
+    <test-case id="1" name="DeckComposition_TotalCount" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="2" name="DeckComposition_DrawnCount" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="3" name="DeckComposition_ZeroDuplicates" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="4" name="DeckComposition_RedCount" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="5" name="DeckComposition_YellowCount" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="6" name="DeckComposition_GreenCount" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="7" name="DeckComposition_BlueCount" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="8" name="DeckComposition_WildCount" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="9" name="DeckComposition_Wild4Count" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="10" name="DeckComposition_PointValues" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="11" name="Dealing_HandSize" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="12" name="Dealing_HandSize" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="13" name="Dealing_HandSize" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="14" name="Dealing_HandSize" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="15" name="Dealing_AllDealtCardsUnique" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="16" name="Dealing_RemainingDrawPile" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="17" name="Encapsulation_DistinctHandInstances" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="18" name="Encapsulation_NoStateLeakage" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="19" name="Rule_MatchColor" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="20" name="Rule_MatchNumber" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="21" name="Rule_MatchActionSymbol" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="22" name="Rule_WildUniversality" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="23" name="Rule_IllegalMove_Rejected" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="24" name="Rule_WildDraw4_LegalWithoutMatchingColor" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="25" name="Rule_WildDraw4_BluffDetectedWithMatchingColor" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="26" name="Effect_Skip_4P_Target" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="27" name="Effect_Skip_4P_NextTurn" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="28" name="Effect_Reverse_4P_InvertsDirection" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="29" name="Effect_Reverse_2P_DirectionUnchanged" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="30" name="Effect_Reverse_2P_ActsAsSkip" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="31" name="Effect_DrawTwo_CardsDealt" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="32" name="Effect_DrawTwo_PenaltyReported" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="33" name="Effect_Wild4_ColorChanged" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="34" name="Effect_Wild4_CardsDealt" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="35" name="Uno_Boundary_4.99s_Success" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="36" name="Uno_Boundary_5.01s_Expired" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="37" name="Uno_ChallengeExecution_Success" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="38" name="Uno_ChallengeExecution_Penalty" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="39" name="Uno_Declared_SafeFromChallenge" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="40" name="Recycle_DrawEmpty" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="41" name="Recycle_Discard108" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="42" name="Recycle_CardDrawnSuccessfully" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="43" name="Recycle_DrawPileRestored" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="44" name="Recycle_TopDiscardPreserved" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="45" name="Conservation_DeckIntegrity_108Cards" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="46" name="Concurrency_UnauthorizedPlayer_Rejected" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="47" name="Timeout_ExactZero_Triggered" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="48" name="LastCardSpecial_WinnerHandZero" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="49" name="LastCardSpecial_PenaltyResolved" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="50" name="Simulation_100Matches_AllCompleted" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="51" name="Simulation_ZeroFailedMatchIds" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="52" name="RuleReq_01_InitialDealing_7CardsPerPlayer" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="53" name="RuleReq_02_Drawing_DrawPileDecreasesByOne" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="54" name="RuleReq_03_Drawing_HumanHandIncreasesByOne" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="55" name="RuleReq_04_Drawing_HUDUpdatesImmediately" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="56" name="RuleReq_05_PlayDrawnCard_WhenLegal" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="57" name="RuleReq_06_PreventPlayingAnotherCard_AfterDrawing" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="58" name="RuleReq_07_PassTurn_AfterUnplayableDraw" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="59" name="RuleReq_08_RejectIllegalCardPlays" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="60" name="RuleReq_09_CorrectSkipProgression" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="61" name="RuleReq_09_CorrectReverseProgression" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="62" name="RuleReq_10_CorrectDrawTwoPenalty" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="63" name="RuleReq_11_CorrectWildColourSelection" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="64" name="RuleReq_12_LegalWildDrawFour" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="65" name="RuleReq_12B_IllegalWildDrawFour_WhenHoldingWild" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="66" name="RuleReq_13_SuccessfulWildDrawFourChallenge" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="67" name="RuleReq_14_FailedWildDrawFourChallenge" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="68" name="RuleReq_15_UnoDeclaration_WhenLeavingOneCard" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="69" name="RuleReq_16_SuccessfulChallenge_AgainstMissedUno" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="70" name="RuleReq_16B_TurnBoundary_ChallengeClosedWhenNextPlayerBegins" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="71" name="RuleReq_17_NoPenalty_WhenUnoDeclared" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="72" name="RuleReq_18_BotTurnExecution" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="73" name="RuleReq_19_HumanToBotToHumanTurnProgression" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="74" name="RuleReq_20_MatchCompletionAndPlayAgain" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="75" name="MattelDraw_VoluntaryDrawAllowed_WhenHoldingPlayableCard" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="76" name="MattelDraw_PlayNewlyDrawnCardAllowed" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="77" name="MattelDraw_PassTurnAllowed_AfterDraw" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="78" name="MattelDraw_PreExistingHandCardBlocked_AfterDrawing" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="79" name="MattelWild4_WildCardInHand_MakesPlayIllegal" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="80" name="MattelWild4_ActiveColorCardInHand_MakesPlayIllegal" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="81" name="MattelWild4_MatchingNumberDiffColor_DoesNotMakeIllegal" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="82" name="MattelWild4_MatchingActionDiffColor_DoesNotMakeIllegal" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="83" name="MattelWild4_PreservesChosenColor_OnSuccessfulChallenge" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="84" name="MattelWild4_PreservesChosenColor_OnFailedChallenge" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="85" name="MattelWild4_PreservesChosenColor_WhenUnchallenged" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="86" name="MattelUno_NoAutoDeclarationOnPlay" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="87" name="MattelUno_PlayerCanCallUnoAfterPlaying" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="88" name="MattelUno_VulnerableUntilNextPlayerBeginsTurn" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="89" name="MattelUno_WindowClosesWhenNextPlayerActs" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="90" name="MattelUno_SuccessfulChallengeDrawsTwoCards" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="91" name="MattelUno_DeclaredPlayerImmuneToChallenge" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="92" name="MattelUno_PlayerAtMoreThanOneCardCannotBeChallenged" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="93" name="TurnOrder_ClockwiseProgression" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="94" name="TurnOrder_CounterClockwiseProgression" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="95" name="TurnOrder_SkipInCounterClockwise" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="96" name="DeckIntegrity_RecyclePreservesActiveDiscard" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="97" name="DeckIntegrity_RecycleRestoresExhaustedDrawPile" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="98" name="WinCondition_EmptyHandTriggersMatchWon" result="Passed" duration="0.001">
+    </test-case>
+  </test-suite>
+</test-run>

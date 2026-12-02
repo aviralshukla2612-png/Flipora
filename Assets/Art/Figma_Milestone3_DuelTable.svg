@@ -1,0 +1,132 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&amp;family=Inter:wght@600;700&amp;display=swap');
+    text { font-family: 'Poppins', -apple-system, sans-serif; }
+    .inter { font-family: 'Inter', sans-serif; }
+  </style>
+
+  <!-- Background Base -->
+  <rect width="390" height="844" fill="#0A2540"/>
+
+  <!-- Top Header HUD (Y: 44-88) -->
+  <g id="Duel_Header">
+    <circle cx="36" cy="66" r="18" fill="#0E3153" stroke="white" stroke-opacity="0.2"/>
+    <text x="36" y="71" fill="#F5C842" font-size="14" text-anchor="middle">⚙</text>
+    
+    <rect x="120" y="48" width="150" height="36" rx="18" fill="#0E3153" stroke="#D83E48" stroke-width="1.5"/>
+    <text x="195" y="71" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">1v1 Duel Arena</text>
+
+    <circle cx="354" cy="66" r="18" fill="#0E3153" stroke="white" stroke-opacity="0.2"/>
+    <text x="354" y="71" fill="#F5C842" font-size="14" text-anchor="middle">⏸</text>
+  </g>
+
+  <!-- Opponent Stage (Top, Y: 110-250) -->
+  <g id="Opponent_Stage" transform="translate(195, 130)">
+    <!-- Opponent Avatar -->
+    <circle cx="0" cy="0" r="32" fill="#D83E48" stroke="#F5C842" stroke-width="3"/>
+    <text x="0" y="8" fill="white" font-size="24" text-anchor="middle">⚔️</text>
+    
+    <rect x="-45" y="38" width="90" height="24" rx="12" fill="#0E3153" stroke="#F5C842" stroke-width="1.5"/>
+    <text x="0" y="54" fill="white" font-size="12" font-weight="800" text-anchor="middle">Vikram (Duel)</text>
+    
+    <!-- Opponent Cards Fans (5 cards face down) -->
+    <g transform="translate(0, 80)">
+      <rect x="-60" y="0" width="36" height="52" rx="4" fill="#0676C8" stroke="white" stroke-width="1" transform="rotate(-15)"/>
+      <rect x="-30" y="0" width="36" height="52" rx="4" fill="#0676C8" stroke="white" stroke-width="1" transform="rotate(-7)"/>
+      <rect x="-10" y="0" width="36" height="52" rx="4" fill="#0676C8" stroke="white" stroke-width="1"/>
+      <rect x="10" y="0" width="36" height="52" rx="4" fill="#0676C8" stroke="white" stroke-width="1" transform="rotate(7)"/>
+      <rect x="30" y="0" width="36" height="52" rx="4" fill="#0676C8" stroke="white" stroke-width="1" transform="rotate(15)"/>
+    </g>
+  </g>
+
+  <!-- Central Duel Clash Arena (Y: 280-480) -->
+  <g id="Central_Duel_Arena">
+    <!-- Clash Glow & Felt Base -->
+    <ellipse cx="195" cy="380" rx="165" ry="110" fill="#0E3153" stroke="#F5C842" stroke-width="2"/>
+    <ellipse cx="195" cy="380" rx="155" ry="100" fill="#17426D" fill-opacity="0.5"/>
+
+    <!-- Active Color Indicator Ring -->
+    <circle cx="195" cy="380" r="34" fill="#0A2540" stroke="#00B8D9" stroke-width="4"/>
+    <text x="195" y="385" fill="#00B8D9" font-size="13" font-weight="900" text-anchor="middle">CYAN</text>
+
+    <!-- Draw Pile -->
+    <g id="Draw_Pile" transform="translate(85, 320)">
+      <rect x="-2" y="-2" width="76" height="106" rx="8" fill="#040E18"/>
+      <rect width="76" height="106" rx="8" fill="#0676C8" stroke="white" stroke-width="1.5"/>
+      <ellipse cx="38" cy="53" rx="22" ry="32" fill="#F5C842" transform="rotate(-25 38 53)"/>
+      <text x="38" y="58" fill="#0A2540" font-size="13" font-weight="900" text-anchor="middle">FLIP</text>
+      <rect x="18" y="90" width="40" height="18" rx="9" fill="#0A2540" stroke="#F5C842" stroke-width="1"/>
+      <text x="38" y="103" fill="white" font-size="10" font-weight="800" text-anchor="middle">DRAW</text>
+    </g>
+
+    <!-- Discard Pile -->
+    <g id="Discard_Pile" transform="translate(230, 320)">
+      <rect width="76" height="106" rx="8" fill="#00B8D9" stroke="white" stroke-width="2"/>
+      <ellipse cx="38" cy="53" rx="20" ry="28" fill="white"/>
+      <text x="38" y="62" fill="#00B8D9" font-size="28" font-weight="900" text-anchor="middle">7</text>
+      <text x="10" y="18" fill="white" font-size="12" font-weight="900">7</text>
+      <text x="66" y="96" fill="white" font-size="12" font-weight="900" transform="rotate(180 66 96)">7</text>
+    </g>
+  </g>
+
+  <!-- Player HUD (Y: 510-560) -->
+  <g id="Player_Duel_HUD" transform="translate(16, 510)">
+    <rect width="358" height="50" rx="16" fill="#0E3153" stroke="white" stroke-opacity="0.1" stroke-width="1.5"/>
+    <circle cx="28" cy="25" r="18" fill="#0676C8" stroke="#F5C842" stroke-width="1.5"/>
+    <text x="28" y="31" fill="white" font-size="14" font-weight="800" text-anchor="middle">S</text>
+    <text x="56" y="31" fill="white" font-size="14" font-weight="800">Srajan (You)</text>
+    
+    <!-- Turn Timer Badge -->
+    <rect x="250" y="10" width="96" height="30" rx="15" fill="#1D9B55" stroke="#F5C842" stroke-width="1.5"/>
+    <text x="298" y="30" fill="white" font-size="12" font-weight="900" text-anchor="middle">YOUR TURN 14s</text>
+  </g>
+
+  <!-- Player Hand (Y: 575-730) -->
+  <g id="Player_Hand" transform="translate(195, 660)">
+    <!-- 5 Cards in Hand Arc -->
+    <!-- Card 1: Blue 2 -->
+    <g transform="translate(-130, -30) rotate(-14)">
+      <rect width="72" height="102" rx="8" fill="#0676C8" stroke="white" stroke-width="1.5"/>
+      <ellipse cx="36" cy="51" rx="18" ry="26" fill="white"/>
+      <text x="36" y="60" fill="#0676C8" font-size="24" font-weight="900" text-anchor="middle">2</text>
+    </g>
+    <!-- Card 2: Green 5 -->
+    <g transform="translate(-65, -45) rotate(-7)">
+      <rect width="72" height="102" rx="8" fill="#1D9B55" stroke="white" stroke-width="1.5"/>
+      <ellipse cx="36" cy="51" rx="18" ry="26" fill="white"/>
+      <text x="36" y="60" fill="#1D9B55" font-size="24" font-weight="900" text-anchor="middle">5</text>
+    </g>
+    <!-- Card 3 (Selected & Lifted): Cyan 7 -->
+    <g transform="translate(0, -75)">
+      <rect x="-4" y="-4" width="80" height="110" rx="10" fill="#F5C842"/>
+      <rect width="72" height="102" rx="8" fill="#00B8D9" stroke="white" stroke-width="2"/>
+      <ellipse cx="36" cy="51" rx="18" ry="26" fill="white"/>
+      <text x="36" y="60" fill="#00B8D9" font-size="24" font-weight="900" text-anchor="middle">7</text>
+    </g>
+    <!-- Card 4: Red Skip -->
+    <g transform="translate(65, -45) rotate(7)">
+      <rect width="72" height="102" rx="8" fill="#D83E48" stroke="white" stroke-width="1.5"/>
+      <ellipse cx="36" cy="51" rx="18" ry="26" fill="white"/>
+      <text x="36" y="58" fill="#D83E48" font-size="20" font-weight="900" text-anchor="middle">⊘</text>
+    </g>
+    <!-- Card 5: Wild Draw 4 -->
+    <g transform="translate(130, -30) rotate(14)">
+      <rect width="72" height="102" rx="8" fill="#0A2540" stroke="#F5C842" stroke-width="1.5"/>
+      <circle cx="36" cy="51" r="20" fill="#17426D"/>
+      <text x="36" y="58" fill="#F5C842" font-size="18" font-weight="900" text-anchor="middle">+4</text>
+    </g>
+  </g>
+
+  <!-- Bottom Action Dock (Y: 746-814) -->
+  <g id="Action_Dock" transform="translate(16, 746)">
+    <rect width="358" height="68" rx="22" fill="#0E3153" stroke="white" stroke-opacity="0.12" stroke-width="1.5"/>
+    <rect x="14" y="12" width="105" height="44" rx="14" fill="#0676C8"/>
+    <text x="66" y="39" fill="white" font-size="12" font-weight="800" text-anchor="middle">DRAW</text>
+
+    <rect x="127" y="10" width="104" height="48" rx="14" fill="#F5C842"/>
+    <text x="179" y="39" fill="#0A2540" font-size="14" font-weight="900" text-anchor="middle">UNO!</text>
+
+    <rect x="239" y="12" width="105" height="44" rx="14" fill="#1D9B55"/>
+    <text x="291" y="39" fill="white" font-size="12" font-weight="800" text-anchor="middle">PLAY</text>
+  </g>
+</svg>

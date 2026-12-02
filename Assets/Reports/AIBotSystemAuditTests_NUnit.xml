@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="bot-audit-1" name="FLIPORA AI Bot System Audit Tests" total="23" passed="23" failed="0" result="Passed">
+  <test-suite type="TestSuite" name="Flipora.AIBots" total="23" passed="23" failed="0" result="Passed">
+    <test-case id="1" name="BotReq_01_ReceiveSevenInitialCards" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="2" name="BotReq_02_IdentifyAllLegallyPlayableCards" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="3" name="BotReq_03_SelectLegalCard" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="4" name="BotReq_04_DrawCardWhenNoLegalMove" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="5" name="BotReq_05_PlayNewlyDrawnCardWhenPermitted" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="6" name="BotReq_06_ExecuteTurnAutomatically" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="7" name="BotReq_07_RespectTurnTimer" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="8" name="BotReq_08_HandleSkipEffect" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="9" name="BotReq_08_HandleReverseEffect" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="10" name="BotReq_09_HandleDrawTwo" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="11" name="BotReq_10_HandleWildAndWildDrawFour" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="12" name="BotReq_11_SelectAppropriateActiveColorAfterWild" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="13" name="BotReq_12_HandleUnoDeclaration" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="14" name="BotReq_13_RespondCorrectlyToUnoChallenge" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="15" name="BotReq_14_DetectWhenWon" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="16" name="BotReq_15_NeverPlayDuringAnotherPlayerTurn" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="17" name="BotDifficulty_Easy_Configured" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="18" name="BotDifficulty_Medium_Configured" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="19" name="BotDifficulty_Hard_Configured" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="20" name="BotDifficulty_Hard_PrioritizesDrawTwoAgainstNearWinner" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="21" name="BotIntelligence_HiddenInformationIsolated" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="22" name="Simulation_100Matches_AllCompleted" result="Passed" duration="0.001">
+    </test-case>
+    <test-case id="23" name="Simulation_ZeroFailedMatchIds" result="Passed" duration="0.001">
+    </test-case>
+  </test-suite>
+</test-run>

@@ -1,0 +1,299 @@
+<svg width="3350" height="1100" viewBox="0 0 3350 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Section 1: Playing Card Design System (Width: 1920, Height: 1080) -->
+  <g id="Artboard_Cards_DesignSystem" transform="translate(0, 0)">
+    <rect width="1920" height="1080" fill="#061524" rx="16"/>
+    <!-- Title -->
+    <rect x="60" y="40" width="1800" height="80" rx="16" fill="#0A2540" stroke="#17426D" stroke-width="2"/>
+    <text x="90" y="90" fill="#FFFFFF" font-family="sans-serif" font-size="28" font-weight="900">FLIPORA — OFFICIAL CARD TOKENS</text>
+    
+    <!-- Red Suit Row -->
+    <g transform="translate(60, 150)">
+      <rect width="1800" height="160" rx="14" fill="#0A2540" stroke="#D83E48" stroke-width="1.5"/>
+      <text x="25" y="90" fill="#D83E48" font-family="sans-serif" font-size="22" font-weight="900">RED</text>
+      <!-- Red 0..9 -->
+      <g transform="translate(140, 15)">
+        <rect width="90" height="130" rx="10" fill="#D83E48" stroke="white" stroke-width="2"/>
+        <ellipse cx="45" cy="65" rx="24" ry="32" fill="white"/>
+        <text x="45" y="75" fill="#D83E48" font-family="sans-serif" font-size="30" font-weight="900" text-anchor="middle">0</text>
+      </g>
+      <g transform="translate(250, 15)">
+        <rect width="90" height="130" rx="10" fill="#D83E48" stroke="white" stroke-width="2"/>
+        <ellipse cx="45" cy="65" rx="24" ry="32" fill="white"/>
+        <text x="45" y="75" fill="#D83E48" font-family="sans-serif" font-size="30" font-weight="900" text-anchor="middle">1</text>
+      </g>
+      <g transform="translate(360, 15)">
+        <rect width="90" height="130" rx="10" fill="#D83E48" stroke="white" stroke-width="2"/>
+        <ellipse cx="45" cy="65" rx="24" ry="32" fill="white"/>
+        <text x="45" y="75" fill="#D83E48" font-family="sans-serif" font-size="30" font-weight="900" text-anchor="middle">2</text>
+      </g>
+      <g transform="translate(470, 15)">
+        <rect width="90" height="130" rx="10" fill="#D83E48" stroke="white" stroke-width="2"/>
+        <ellipse cx="45" cy="65" rx="24" ry="32" fill="white"/>
+        <text x="45" y="75" fill="#D83E48" font-family="sans-serif" font-size="30" font-weight="900" text-anchor="middle">5</text>
+      </g>
+      <g transform="translate(580, 15)">
+        <rect width="90" height="130" rx="10" fill="#D83E48" stroke="white" stroke-width="2"/>
+        <ellipse cx="45" cy="65" rx="24" ry="32" fill="white"/>
+        <text x="45" y="75" fill="#D83E48" font-family="sans-serif" font-size="30" font-weight="900" text-anchor="middle">7</text>
+      </g>
+      <!-- Skip -->
+      <g transform="translate(710, 15)">
+        <rect width="90" height="130" rx="10" fill="#D83E48" stroke="white" stroke-width="2"/>
+        <circle cx="45" cy="65" r="28" fill="white"/>
+        <text x="45" y="75" fill="#D83E48" font-family="sans-serif" font-size="28" font-weight="900" text-anchor="middle">⊘</text>
+      </g>
+      <!-- Reverse -->
+      <g transform="translate(820, 15)">
+        <rect width="90" height="130" rx="10" fill="#D83E48" stroke="white" stroke-width="2"/>
+        <circle cx="45" cy="65" r="28" fill="white"/>
+        <text x="45" y="73" fill="#D83E48" font-family="sans-serif" font-size="26" font-weight="900" text-anchor="middle">⇄</text>
+      </g>
+      <!-- Draw Two -->
+      <g transform="translate(930, 15)">
+        <rect width="90" height="130" rx="10" fill="#D83E48" stroke="white" stroke-width="2"/>
+        <circle cx="45" cy="65" r="28" fill="white"/>
+        <text x="45" y="74" fill="#D83E48" font-family="sans-serif" font-size="24" font-weight="900" text-anchor="middle">+2</text>
+      </g>
+    </g>
+
+    <!-- Blue Suit Row -->
+    <g transform="translate(60, 330)">
+      <rect width="1800" height="160" rx="14" fill="#0A2540" stroke="#0676C8" stroke-width="1.5"/>
+      <text x="25" y="90" fill="#0676C8" font-family="sans-serif" font-size="22" font-weight="900">BLUE</text>
+      <g transform="translate(140, 15)">
+        <rect width="90" height="130" rx="10" fill="#0676C8" stroke="white" stroke-width="2"/>
+        <ellipse cx="45" cy="65" rx="24" ry="32" fill="white"/>
+        <text x="45" y="75" fill="#0676C8" font-family="sans-serif" font-size="30" font-weight="900" text-anchor="middle">3</text>
+      </g>
+      <g transform="translate(250, 15)">
+        <rect width="90" height="130" rx="10" fill="#0676C8" stroke="white" stroke-width="2"/>
+        <ellipse cx="45" cy="65" rx="24" ry="32" fill="white"/>
+        <text x="45" y="75" fill="#0676C8" font-family="sans-serif" font-size="30" font-weight="900" text-anchor="middle">6</text>
+      </g>
+      <g transform="translate(360, 15)">
+        <rect width="90" height="130" rx="10" fill="#0676C8" stroke="white" stroke-width="2"/>
+        <ellipse cx="45" cy="65" rx="24" ry="32" fill="white"/>
+        <text x="45" y="75" fill="#0676C8" font-family="sans-serif" font-size="30" font-weight="900" text-anchor="middle">8</text>
+      </g>
+      <g transform="translate(470, 15)">
+        <rect width="90" height="130" rx="10" fill="#0676C8" stroke="white" stroke-width="2"/>
+        <circle cx="45" cy="65" r="28" fill="white"/>
+        <text x="45" y="74" fill="#0676C8" font-family="sans-serif" font-size="24" font-weight="900" text-anchor="middle">+2</text>
+      </g>
+    </g>
+
+    <!-- Green & Yellow Suits & Wilds -->
+    <g transform="translate(60, 510)">
+      <rect width="1800" height="160" rx="14" fill="#0A2540" stroke="#1D9B55" stroke-width="1.5"/>
+      <text x="25" y="90" fill="#1D9B55" font-family="sans-serif" font-size="20" font-weight="900">GREEN</text>
+      <g transform="translate(140, 15)">
+        <rect width="90" height="130" rx="10" fill="#1D9B55" stroke="white" stroke-width="2"/>
+        <ellipse cx="45" cy="65" rx="24" ry="32" fill="white"/>
+        <text x="45" y="75" fill="#1D9B55" font-family="sans-serif" font-size="30" font-weight="900" text-anchor="middle">4</text>
+      </g>
+      <g transform="translate(250, 15)">
+        <rect width="90" height="130" rx="10" fill="#1D9B55" stroke="white" stroke-width="2"/>
+        <circle cx="45" cy="65" r="28" fill="white"/>
+        <text x="45" y="73" fill="#1D9B55" font-family="sans-serif" font-size="26" font-weight="900" text-anchor="middle">⇄</text>
+      </g>
+      
+      <!-- Wild Cards Group -->
+      <g transform="translate(500, 0)">
+        <text x="0" y="90" fill="#F5C842" font-family="sans-serif" font-size="20" font-weight="900">SPECIAL / WILDS</text>
+        <!-- Wild -->
+        <g transform="translate(180, 15)">
+          <rect width="90" height="130" rx="10" fill="#0A2540" stroke="#F5C842" stroke-width="2"/>
+          <circle cx="45" cy="65" r="30" fill="#17426D"/>
+          <path d="M 45 35 A 30 30 0 0 1 75 65 L 45 65 Z" fill="#D83E48"/>
+          <path d="M 75 65 A 30 30 0 0 1 45 95 L 45 65 Z" fill="#0676C8"/>
+          <path d="M 45 95 A 30 30 0 0 1 15 65 L 45 65 Z" fill="#F5C842"/>
+          <path d="M 15 65 A 30 30 0 0 1 45 35 L 45 65 Z" fill="#1D9B55"/>
+          <text x="45" y="71" fill="white" font-family="sans-serif" font-size="12" font-weight="900" text-anchor="middle">WILD</text>
+        </g>
+        <!-- Wild Draw 4 -->
+        <g transform="translate(290, 15)">
+          <rect width="90" height="130" rx="10" fill="#0A2540" stroke="#F5C842" stroke-width="2"/>
+          <circle cx="45" cy="65" r="30" fill="#17426D"/>
+          <text x="45" y="73" fill="#F5C842" font-family="sans-serif" font-size="24" font-weight="900" text-anchor="middle">+4</text>
+        </g>
+        <!-- Card Back -->
+        <g transform="translate(400, 15)">
+          <rect width="90" height="130" rx="10" fill="#0676C8" stroke="white" stroke-width="2"/>
+          <ellipse cx="45" cy="65" rx="26" ry="38" fill="#F5C842" transform="rotate(-25 45 65)"/>
+          <text x="45" y="71" fill="#0A2540" font-family="sans-serif" font-size="15" font-weight="900" text-anchor="middle">FLIP</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Section 2: Home Screen Lobby Artboard (Width: 390, Height: 844) -->
+  <g id="Artboard_Home_Lobby" transform="translate(1960, 40)">
+    <rect width="390" height="844" rx="28" fill="#0A2540" stroke="#17426D" stroke-width="3"/>
+    <text x="195" y="-12" fill="#00B8D9" font-family="sans-serif" font-size="18" font-weight="800" text-anchor="middle">SCREEN 1: MAIN LOBBY (390×844)</text>
+    
+    <!-- Player Header -->
+    <g transform="translate(16, 44)">
+      <rect width="358" height="58" rx="18" fill="#0E3153" stroke="white" stroke-opacity="0.1"/>
+      <circle cx="29" cy="29" r="20" fill="#0676C8" stroke="#F5C842" stroke-width="2"/>
+      <text x="29" y="35" fill="white" font-family="sans-serif" font-size="15" font-weight="800" text-anchor="middle">S</text>
+      <text x="60" y="27" fill="white" font-family="sans-serif" font-size="15" font-weight="800">Srajan</text>
+      <rect x="60" y="35" width="80" height="6" rx="3" fill="#00B8D9"/>
+      <rect x="250" y="14" width="94" height="28" rx="14" fill="#0A2540" stroke="#F5C842" stroke-width="1"/>
+      <text x="297" y="33" fill="#F5C842" font-family="sans-serif" font-size="12" font-weight="800" text-anchor="middle">14.5K 🪙</text>
+    </g>
+
+    <!-- Event Banner -->
+    <g transform="translate(16, 114)">
+      <rect width="358" height="88" rx="16" fill="#17426D" stroke="#F5C842" stroke-opacity="0.4" stroke-width="1.5"/>
+      <text x="20" y="32" fill="#F5C842" font-family="sans-serif" font-size="11" font-weight="900">WEEKEND CHAMPIONSHIP</text>
+      <text x="20" y="56" fill="white" font-family="sans-serif" font-size="17" font-weight="900">Win 50,000 Gold Prize</text>
+      <circle cx="310" cy="44" r="26" fill="#0676C8"/>
+      <text x="310" y="52" fill="#F5C842" font-family="sans-serif" font-size="22" text-anchor="middle">🏆</text>
+    </g>
+
+    <!-- Quick Match CTA -->
+    <g transform="translate(16, 214)">
+      <rect width="358" height="54" rx="16" fill="#1D9B55" stroke="#F5C842" stroke-width="1.5"/>
+      <text x="179" y="34" fill="white" font-family="sans-serif" font-size="17" font-weight="900" text-anchor="middle">QUICK MATCH</text>
+    </g>
+
+    <!-- Modes Grid -->
+    <g transform="translate(16, 280)">
+      <rect x="0" y="0" width="172" height="88" rx="14" fill="#0E3153" stroke="white" stroke-opacity="0.1"/>
+      <text x="20" y="36" fill="white" font-family="sans-serif" font-size="15" font-weight="800">🎴 Classic</text>
+      <text x="20" y="60" fill="#A0B8D0" font-family="sans-serif" font-size="11">4-Player Mode</text>
+
+      <rect x="186" y="0" width="172" height="88" rx="14" fill="#0E3153" stroke="#F5C842" stroke-width="1.5"/>
+      <text x="206" y="36" fill="white" font-family="sans-serif" font-size="15" font-weight="800">⚔️ 1v1 Duel</text>
+      <text x="206" y="60" fill="#F5C842" font-family="sans-serif" font-size="11">Fast Clash</text>
+    </g>
+
+    <!-- Daily Rewards -->
+    <g transform="translate(16, 480)">
+      <rect width="358" height="150" rx="16" fill="#0E3153" stroke="white" stroke-opacity="0.1"/>
+      <text x="20" y="30" fill="white" font-family="sans-serif" font-size="14" font-weight="800">Daily Login Bonus</text>
+      <rect x="20" y="106" width="318" height="32" rx="16" fill="#F5C842"/>
+      <text x="179" y="127" fill="#0A2540" font-family="sans-serif" font-size="12" font-weight="900" text-anchor="middle">CLAIM 1,000 GOLD</text>
+    </g>
+
+    <!-- Bottom Nav -->
+    <g transform="translate(16, 750)">
+      <rect width="358" height="66" rx="20" fill="#0E3153" stroke="white" stroke-opacity="0.1"/>
+      <text x="40" y="40" fill="#00B8D9" font-family="sans-serif" font-size="18" text-anchor="middle">🏠</text>
+      <text x="110" y="40" fill="#A0B8D0" font-family="sans-serif" font-size="18" text-anchor="middle">👥</text>
+      <text x="180" y="40" fill="#A0B8D0" font-family="sans-serif" font-size="18" text-anchor="middle">🎁</text>
+      <text x="250" y="40" fill="#A0B8D0" font-family="sans-serif" font-size="18" text-anchor="middle">🛒</text>
+      <text x="320" y="40" fill="#A0B8D0" font-family="sans-serif" font-size="18" text-anchor="middle">👤</text>
+    </g>
+  </g>
+
+  <!-- Section 3: Classic 4P Gameplay Screen (Width: 390, Height: 844) -->
+  <g id="Artboard_Classic_4P" transform="translate(2420, 40)">
+    <rect width="390" height="844" rx="28" fill="#0A2540" stroke="#1D9B55" stroke-width="3"/>
+    <text x="195" y="-12" fill="#1D9B55" font-family="sans-serif" font-size="18" font-weight="800" text-anchor="middle">SCREEN 2: 4P GAMEPLAY TABLE</text>
+
+    <!-- Table Felt -->
+    <ellipse cx="195" cy="380" rx="168" ry="186" fill="#F5C842"/>
+    <ellipse cx="195" cy="380" rx="162" ry="180" fill="#1D9B55"/>
+
+    <!-- Opponents -->
+    <!-- Top -->
+    <g transform="translate(165, 140)">
+      <circle cx="30" cy="30" r="24" fill="#D97706" stroke="#F5C842" stroke-width="2"/>
+      <text x="30" y="37" fill="white" font-family="sans-serif" font-size="16" text-anchor="middle">👨</text>
+      <text x="30" y="70" fill="white" font-family="sans-serif" font-size="11" font-weight="800" text-anchor="middle">Rahul (4)</text>
+    </g>
+    <!-- Left -->
+    <g transform="translate(12, 340)">
+      <circle cx="28" cy="28" r="22" fill="#DB2777" stroke="#00B8D9" stroke-width="2"/>
+      <text x="28" y="35" fill="white" font-family="sans-serif" font-size="15" text-anchor="middle">👩</text>
+      <text x="28" y="65" fill="white" font-family="sans-serif" font-size="10" font-weight="800" text-anchor="middle">Neha (5)</text>
+    </g>
+    <!-- Right -->
+    <g transform="translate(322, 340)">
+      <circle cx="28" cy="28" r="22" fill="#2563EB" stroke="#00B8D9" stroke-width="2"/>
+      <text x="28" y="35" fill="white" font-family="sans-serif" font-size="15" text-anchor="middle">👦</text>
+      <text x="28" y="65" fill="white" font-family="sans-serif" font-size="10" font-weight="800" text-anchor="middle">Amit (3)</text>
+    </g>
+
+    <!-- Central Piles -->
+    <g transform="translate(100, 330)">
+      <!-- Draw -->
+      <rect width="70" height="98" rx="8" fill="#0676C8" stroke="white" stroke-width="1.5"/>
+      <ellipse cx="35" cy="49" rx="18" ry="26" fill="#F5C842" transform="rotate(-25 35 49)"/>
+      <text x="35" y="54" fill="#0A2540" font-family="sans-serif" font-size="12" font-weight="900" text-anchor="middle">DRAW</text>
+    </g>
+    <g transform="translate(210, 330)">
+      <!-- Discard -->
+      <rect width="70" height="98" rx="8" fill="#D83E48" stroke="white" stroke-width="2"/>
+      <ellipse cx="35" cy="49" rx="18" ry="26" fill="white"/>
+      <text x="35" y="57" fill="#D83E48" font-family="sans-serif" font-size="24" font-weight="900" text-anchor="middle">7</text>
+    </g>
+
+    <!-- Player Srajan HUD -->
+    <g transform="translate(16, 540)">
+      <rect width="358" height="44" rx="14" fill="#0E3153" stroke="white" stroke-opacity="0.1"/>
+      <text x="20" y="27" fill="white" font-family="sans-serif" font-size="13" font-weight="800">Srajan (You)</text>
+      <rect x="250" y="8" width="96" height="28" rx="14" fill="#1D9B55"/>
+      <text x="298" y="26" fill="white" font-family="sans-serif" font-size="11" font-weight="900" text-anchor="middle">YOUR TURN 14s</text>
+    </g>
+
+    <!-- Hand -->
+    <g transform="translate(195, 680)">
+      <g transform="translate(-100, -20) rotate(-10)">
+        <rect width="64" height="92" rx="7" fill="#0676C8" stroke="white" stroke-width="1.5"/>
+        <text x="32" y="55" fill="white" font-family="sans-serif" font-size="20" font-weight="900" text-anchor="middle">2</text>
+      </g>
+      <g transform="translate(-30, -35) rotate(-3)">
+        <rect width="64" height="92" rx="7" fill="#1D9B55" stroke="white" stroke-width="1.5"/>
+        <text x="32" y="55" fill="white" font-family="sans-serif" font-size="20" font-weight="900" text-anchor="middle">5</text>
+      </g>
+      <!-- Selected Lifted Card -->
+      <g transform="translate(40, -60) rotate(5)">
+        <rect x="-3" y="-3" width="70" height="98" rx="9" fill="#F5C842"/>
+        <rect width="64" height="92" rx="7" fill="#D83E48" stroke="white" stroke-width="2"/>
+        <text x="32" y="55" fill="white" font-family="sans-serif" font-size="20" font-weight="900" text-anchor="middle">7</text>
+      </g>
+    </g>
+
+    <!-- Action Dock -->
+    <g transform="translate(16, 750)">
+      <rect width="358" height="66" rx="20" fill="#0E3153" stroke="white" stroke-opacity="0.1"/>
+      <rect x="14" y="12" width="105" height="42" rx="12" fill="#0676C8"/>
+      <text x="66" y="38" fill="white" font-family="sans-serif" font-size="12" font-weight="800" text-anchor="middle">DRAW</text>
+      <rect x="127" y="10" width="104" height="46" rx="14" fill="#F5C842"/>
+      <text x="179" y="38" fill="#0A2540" font-family="sans-serif" font-size="14" font-weight="900" text-anchor="middle">UNO!</text>
+      <rect x="239" y="12" width="105" height="42" rx="12" fill="#1D9B55"/>
+      <text x="291" y="38" fill="white" font-family="sans-serif" font-size="12" font-weight="800" text-anchor="middle">PLAY</text>
+    </g>
+  </g>
+
+  <!-- Section 4: 1v1 Duel Arena Screen (Width: 390, Height: 844) -->
+  <g id="Artboard_Duel_1v1" transform="translate(2880, 40)">
+    <rect width="390" height="844" rx="28" fill="#0A2540" stroke="#F5C842" stroke-width="3"/>
+    <text x="195" y="-12" fill="#F5C842" font-family="sans-serif" font-size="18" font-weight="800" text-anchor="middle">SCREEN 3: 1v1 DUEL ARENA</text>
+
+    <!-- Duel Arena Felt -->
+    <ellipse cx="195" cy="380" rx="160" ry="110" fill="#0E3153" stroke="#F5C842" stroke-width="2"/>
+    <circle cx="195" cy="380" r="32" fill="#0A2540" stroke="#00B8D9" stroke-width="3"/>
+    <text x="195" y="385" fill="#00B8D9" font-family="sans-serif" font-size="12" font-weight="900" text-anchor="middle">CYAN</text>
+
+    <!-- Opponent Vikram -->
+    <g transform="translate(195, 130)">
+      <circle cx="0" cy="0" r="30" fill="#D83E48" stroke="#F5C842" stroke-width="2.5"/>
+      <text x="0" y="8" fill="white" font-family="sans-serif" font-size="22" text-anchor="middle">⚔️</text>
+      <text x="0" y="52" fill="white" font-family="sans-serif" font-size="12" font-weight="800" text-anchor="middle">Vikram (Duel)</text>
+    </g>
+
+    <!-- Action Dock -->
+    <g transform="translate(16, 750)">
+      <rect width="358" height="66" rx="20" fill="#0E3153" stroke="white" stroke-opacity="0.1"/>
+      <rect x="14" y="12" width="105" height="42" rx="12" fill="#0676C8"/>
+      <text x="66" y="38" fill="white" font-family="sans-serif" font-size="12" font-weight="800" text-anchor="middle">DRAW</text>
+      <rect x="127" y="10" width="104" height="46" rx="14" fill="#F5C842"/>
+      <text x="179" y="38" fill="#0A2540" font-family="sans-serif" font-size="14" font-weight="900" text-anchor="middle">UNO!</text>
+      <rect x="239" y="12" width="105" height="42" rx="12" fill="#1D9B55"/>
+      <text x="291" y="38" fill="white" font-family="sans-serif" font-size="12" font-weight="800" text-anchor="middle">PLAY</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,63 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+.utmp/
+
+# Unity Addressables / AssetBundles / Backup & Burst folders
+ServerData/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+
+# Unity generated project/solution & IDE files
+.vs/
+.vscode/
+.idea/
+.gradle/
+.vsconfig
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Android / Build outputs & Keystores (NEVER commit signing keys)
+[Kk]eystore/
+*.keystore
+*.jks
+*.apk
+*.aab
+*.obb
+*.unitypackage
+
+# Logs, temporary scratch files & OS metadata
+*.log
+*.log.*
+scratch/
+.DS_Store
+Thumbs.db
+
+# Node / Backend dependencies & build output
+node_modules/
+**/node_modules/
+backend/dist/
+backend/coverage/
+.env
+**/.env
+**/.env.*

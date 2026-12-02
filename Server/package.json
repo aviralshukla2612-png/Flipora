@@ -1,0 +1,13 @@
+{
+  "name": "flipora-online-server",
+  "version": "1.0.0",
+  "description": "Zero-dependency real-time RFC-6455 WebSocket matchmaking, private room, and game sync server for FLIPORA",
+  "main": "flipora_server.js",
+  "scripts": {
+    "start": "node flipora_server.js",
+    "test": "node test_multiplayer_e2e.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
