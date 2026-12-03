@@ -100,6 +100,7 @@ namespace Flipora.Core
         private const string PrefPlayerId = "Flipora_PlayerId_V1";
         private const string PrefInboxSeasonClaimed = "Flipora_Inbox_SeasonClaimed_V1";
         private const string PrefInboxStreakClaimed = "Flipora_Inbox_StreakClaimed_V1";
+        private const string PrefSrajan100kGrant = "Flipora_Srajan_100K_Grant_V1";
 
         public static TableThemeType SelectedTableTheme
         {
@@ -339,7 +340,7 @@ namespace Flipora.Core
             return LoadAvatarForPlayer(playerName, avatarIndex);
         }
 
-        public static string Username => PlayerPrefs.GetString(PrefUsername, "Player");
+        public static string Username => PlayerPrefs.GetString(PrefUsername, "Srajan");
 
         public static string PlayerTag
         {
@@ -361,6 +362,7 @@ namespace Flipora.Core
             if (string.IsNullOrWhiteSpace(newName)) return;
             PlayerPrefs.SetString(PrefUsername, newName.Trim());
             PlayerPrefs.Save();
+            EnsureSrajan100kGranted();
         }
 
         public static string GetRankTitleForPlayer(string playerName, int level = 12)
@@ -442,8 +444,23 @@ namespace Flipora.Core
 
         public static int Coins
         {
-            get => PlayerPrefs.GetInt(PrefCoins, 1500);
+            get
+            {
+                EnsureSrajan100kGranted();
+                return PlayerPrefs.GetInt(PrefCoins, 1500);
+            }
             private set => PlayerPrefs.SetInt(PrefCoins, Mathf.Max(0, value));
+        }
+
+        private static void EnsureSrajan100kGranted()
+        {
+            if (PlayerPrefs.GetInt(PrefSrajan100kGrant, 0) >= 1) return;
+            if (!string.Equals(Username.Trim(), "Srajan", StringComparison.OrdinalIgnoreCase)) return;
+
+            int current = PlayerPrefs.GetInt(PrefCoins, 1500);
+            PlayerPrefs.SetInt(PrefCoins, Mathf.Max(0, current) + 100000);
+            PlayerPrefs.SetInt(PrefSrajan100kGrant, 1);
+            PlayerPrefs.Save();
         }
 
         public static int Gems
