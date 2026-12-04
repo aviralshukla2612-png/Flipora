@@ -39,6 +39,7 @@ ServerData/
 
 # Android / Build outputs & Keystores (NEVER commit signing keys)
 [Kk]eystore/
+StoreAssets/
 *.keystore
 *.jks
 *.apk

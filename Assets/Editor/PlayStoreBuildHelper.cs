@@ -1,3 +1,4 @@
+using System;
 using System.IO;
 using UnityEditor;
 using UnityEditor.Build.Reporting;
@@ -76,6 +77,18 @@ namespace Flipora.EditorTools
             }
 
             ApplyPlayStoreSettings(logResult: true);
+
+            if (string.IsNullOrEmpty(PlayerSettings.Android.keystorePass))
+            {
+                string envStorePass = Environment.GetEnvironmentVariable("FLIPORA_KEYSTORE_PASS");
+                if (!string.IsNullOrEmpty(envStorePass)) PlayerSettings.Android.keystorePass = envStorePass;
+            }
+            if (string.IsNullOrEmpty(PlayerSettings.Android.keyaliasPass))
+            {
+                string envAliasPass = Environment.GetEnvironmentVariable("FLIPORA_KEYALIAS_PASS")
+                    ?? Environment.GetEnvironmentVariable("FLIPORA_KEYSTORE_PASS");
+                if (!string.IsNullOrEmpty(envAliasPass)) PlayerSettings.Android.keyaliasPass = envAliasPass;
+            }
 
             if (string.IsNullOrEmpty(PlayerSettings.Android.keystorePass) ||
                 string.IsNullOrEmpty(PlayerSettings.Android.keyaliasPass))

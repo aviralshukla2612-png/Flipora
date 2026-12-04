@@ -216,7 +216,7 @@ namespace Flipora.Network
     /// </summary>
     public class FliporaOnlineClient : MonoBehaviour
     {
-        public const string DefaultServerUrl = "ws://127.0.0.1:8765";
+        public const string DefaultServerUrl = "ws://54.252.198.29:8765";
         private const string PrefServerUrl = "Flipora_OnlineServerUrl_V1";
 
         private static FliporaOnlineClient _instance;
@@ -249,7 +249,7 @@ namespace Flipora.Network
         }
 
         public static bool IsUsingDefaultLocalhost =>
-            string.Equals(ServerUrl, DefaultServerUrl, StringComparison.OrdinalIgnoreCase);
+            Uri.TryCreate(ServerUrl, UriKind.Absolute, out Uri uri) && uri.IsLoopback;
 
         public static string ServerUrl
         {
