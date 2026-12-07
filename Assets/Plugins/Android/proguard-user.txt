@@ -1,0 +1,4 @@
+-keep class com.flipora.auth.** { *; }
+-keep class androidx.credentials.** { *; }
+-keep class com.google.android.libraries.identity.googleid.** { *; }
+-keepnames class * implements androidx.credentials.CredentialProvider

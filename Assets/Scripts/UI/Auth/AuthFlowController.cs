@@ -419,27 +419,63 @@ namespace Flipora.UI.Auth
 
         public void HandleContinueWithGoogle()
         {
-            BeginAuthTransition(
-                "Google",
-                $"SIGNED IN AS {GameModeContext.Username.ToUpperInvariant()} • CONNECTING...",
-                0.28f);
+            if (_isSelectionLocked || _hasTransitioned) return;
+            SetAuthButtonsLocked(true);
+
+            AudioClip sfx = Resources.Load<AudioClip>("Audio/SFX_ButtonClick");
+            if (sfx != null) Flipora.Audio.AudioManager.Instance?.PlayUI(sfx);
+
+            if (_statusText != null) _statusText.text = "OPENING GOOGLE SIGN-IN...";
+
+            GoogleSignInBridge.Instance.SignIn(
+                onSuccess: account =>
+                {
+                    if (_hasTransitioned) return;
+                    GameModeContext.SetGoogleAccount(account.DisplayName, account.Email, account.UserId);
+                    if (_statusText != null)
+                        _statusText.text = $"SIGNED IN AS {GameModeContext.Username.ToUpperInvariant()} • CONNECTING...";
+                    StartCoroutine(TransitionAfterBriefFeedback(0.28f));
+                },
+                onCancel: () =>
+                {
+                    if (_hasTransitioned) return;
+                    SetAuthButtonsLocked(false);
+                    if (_statusText != null)
+                        _statusText.text = "GOOGLE SIGN-IN CANCELLED";
+                },
+                onError: err =>
+                {
+                    if (_hasTransitioned) return;
+                    SetAuthButtonsLocked(false);
+                    Debug.LogWarning($"[AuthFlowController] Google Sign-In failed: {err}");
+                    if (_statusText != null)
+                        _statusText.text = "GOOGLE POPUP UNAVAILABLE — TAP PLAY AS GUEST OR RETRY";
+                });
         }
 
         public void HandlePlayAsGuest()
         {
+            if (!GameModeContext.IsSignedInWithGoogle && string.IsNullOrEmpty(PlayerPrefs.GetString("Flipora_Username", string.Empty)))
+            {
+                GameModeContext.SetUsername(GameModeContext.DefaultUsername);
+            }
             BeginAuthTransition(
                 "Guest",
                 "ENTERING ROYAL ARENA AS GUEST...",
                 0.18f);
         }
 
+        private void SetAuthButtonsLocked(bool locked)
+        {
+            _isSelectionLocked = locked;
+            if (_googleButton != null) _googleButton.interactable = !locked;
+            if (_guestButton != null) _guestButton.interactable = !locked;
+        }
+
         private void BeginAuthTransition(string provider, string statusMessage, float feedbackDelay)
         {
             if (_isSelectionLocked || _hasTransitioned) return;
-            _isSelectionLocked = true;
-
-            if (_googleButton != null) _googleButton.interactable = false;
-            if (_guestButton != null) _guestButton.interactable = false;
+            SetAuthButtonsLocked(true);
 
             AudioClip sfx = Resources.Load<AudioClip>("Audio/SFX_ButtonClick");
             if (sfx != null) Flipora.Audio.AudioManager.Instance?.PlayUI(sfx);

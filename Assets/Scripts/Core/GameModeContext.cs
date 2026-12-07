@@ -97,10 +97,16 @@ namespace Flipora.Core
         private const string PrefFriendsList = "Flipora_FriendsList_V2";
         private const string PrefChatsSent = "Flipora_ChatsSent";
         private const string PrefTableTheme = "Flipora_SelectedTableTheme_V1";
+        public const int DefaultStartingCoins = 5000;
+        public const int DefaultStartingGems = 25;
+        public const string DefaultUsername = "Player";
+
         private const string PrefPlayerId = "Flipora_PlayerId_V1";
+        private const string PrefAuthProvider = "Flipora_AuthProvider";
+        private const string PrefGoogleEmail = "Flipora_GoogleEmail_V1";
+        private const string PrefGoogleUserId = "Flipora_GoogleUserId_V1";
         private const string PrefInboxSeasonClaimed = "Flipora_Inbox_SeasonClaimed_V1";
         private const string PrefInboxStreakClaimed = "Flipora_Inbox_StreakClaimed_V1";
-        private const string PrefSrajan100kGrant = "Flipora_Srajan_100K_Grant_V1";
 
         public static TableThemeType SelectedTableTheme
         {
@@ -309,7 +315,7 @@ namespace Flipora.Core
         {
             string low = string.IsNullOrEmpty(playerName) ? "" : playerName.ToLowerInvariant();
             string userLow = Username.ToLowerInvariant();
-            if (low.Contains("you") || low.Contains("srajan") || (!string.IsNullOrEmpty(userLow) && low.Contains(userLow)))
+            if (low.Contains("you") || (!string.IsNullOrEmpty(userLow) && low == userLow))
                 return Resources.Load<Sprite>("UI/Avatars/Avatar_Srajan");
 
             for (int i = 0; i < FemaleRoster.Length; i++)
@@ -340,7 +346,28 @@ namespace Flipora.Core
             return LoadAvatarForPlayer(playerName, avatarIndex);
         }
 
-        public static string Username => PlayerPrefs.GetString(PrefUsername, "Srajan");
+        public static string Username => PlayerPrefs.GetString(PrefUsername, DefaultUsername);
+
+        public static string AuthProvider => PlayerPrefs.GetString(PrefAuthProvider, string.Empty);
+        public static string GoogleEmail => PlayerPrefs.GetString(PrefGoogleEmail, string.Empty);
+        public static string GoogleUserId => PlayerPrefs.GetString(PrefGoogleUserId, string.Empty);
+        public static bool IsSignedInWithGoogle =>
+            string.Equals(AuthProvider, "Google", StringComparison.OrdinalIgnoreCase) &&
+            !string.IsNullOrEmpty(GoogleEmail);
+
+        public static void SetGoogleAccount(string displayName, string email, string userId)
+        {
+            string cleanName = string.IsNullOrWhiteSpace(displayName)
+                ? (!string.IsNullOrWhiteSpace(email) ? email.Split('@')[0] : DefaultUsername)
+                : displayName.Trim();
+            if (cleanName.Length > 24) cleanName = cleanName.Substring(0, 24).Trim();
+
+            PlayerPrefs.SetString(PrefUsername, cleanName);
+            PlayerPrefs.SetString(PrefAuthProvider, "Google");
+            PlayerPrefs.SetString(PrefGoogleEmail, string.IsNullOrWhiteSpace(email) ? string.Empty : email.Trim());
+            PlayerPrefs.SetString(PrefGoogleUserId, string.IsNullOrWhiteSpace(userId) ? string.Empty : userId.Trim());
+            PlayerPrefs.Save();
+        }
 
         public static string PlayerTag
         {
@@ -362,7 +389,6 @@ namespace Flipora.Core
             if (string.IsNullOrWhiteSpace(newName)) return;
             PlayerPrefs.SetString(PrefUsername, newName.Trim());
             PlayerPrefs.Save();
-            EnsureSrajan100kGranted();
         }
 
         public static string GetRankTitleForPlayer(string playerName, int level = 12)
@@ -444,28 +470,13 @@ namespace Flipora.Core
 
         public static int Coins
         {
-            get
-            {
-                EnsureSrajan100kGranted();
-                return PlayerPrefs.GetInt(PrefCoins, 1500);
-            }
+            get => PlayerPrefs.GetInt(PrefCoins, DefaultStartingCoins);
             private set => PlayerPrefs.SetInt(PrefCoins, Mathf.Max(0, value));
-        }
-
-        private static void EnsureSrajan100kGranted()
-        {
-            if (PlayerPrefs.GetInt(PrefSrajan100kGrant, 0) >= 1) return;
-            if (!string.Equals(Username.Trim(), "Srajan", StringComparison.OrdinalIgnoreCase)) return;
-
-            int current = PlayerPrefs.GetInt(PrefCoins, 1500);
-            PlayerPrefs.SetInt(PrefCoins, Mathf.Max(0, current) + 100000);
-            PlayerPrefs.SetInt(PrefSrajan100kGrant, 1);
-            PlayerPrefs.Save();
         }
 
         public static int Gems
         {
-            get => PlayerPrefs.GetInt(PrefGems, 25);
+            get => PlayerPrefs.GetInt(PrefGems, DefaultStartingGems);
             private set => PlayerPrefs.SetInt(PrefGems, Mathf.Max(0, value));
         }
 
@@ -552,38 +563,21 @@ namespace Flipora.Core
             }
         }
 
-        public static bool IsInboxSeasonClaimed => PlayerPrefs.GetInt(PrefInboxSeasonClaimed, 0) >= 1;
-        public static bool IsInboxStreakClaimed => PlayerPrefs.GetInt(PrefInboxStreakClaimed, 0) >= 1;
+        public static bool IsInboxSeasonClaimed => true;
+        public static bool IsInboxStreakClaimed => true;
 
-        public static int UnclaimedInboxRewardCount =>
-            (IsInboxSeasonClaimed ? 0 : 1) + (IsInboxStreakClaimed ? 0 : 1);
+        public static int UnclaimedInboxRewardCount => 0;
 
-        public static bool TryClaimInboxSeasonReward()
-        {
-            if (IsInboxSeasonClaimed) return false;
-            PlayerPrefs.SetInt(PrefInboxSeasonClaimed, 1);
-            AddCoins(5000);
-            RefreshInboxNotificationFlag();
-            return true;
-        }
+        public static bool TryClaimInboxSeasonReward() => false;
 
-        public static bool TryClaimInboxStreakReward()
-        {
-            if (IsInboxStreakClaimed) return false;
-            PlayerPrefs.SetInt(PrefInboxStreakClaimed, 1);
-            AddGems(25);
-            RefreshInboxNotificationFlag();
-            return true;
-        }
+        public static bool TryClaimInboxStreakReward() => false;
 
         public static bool TryClaimAllInboxRewards(out int coinsGranted, out int gemsGranted)
         {
             coinsGranted = 0;
             gemsGranted = 0;
-            if (TryClaimInboxSeasonReward()) coinsGranted = 5000;
-            if (TryClaimInboxStreakReward()) gemsGranted = 25;
             HasUnreadNotifications = false;
-            return coinsGranted > 0 || gemsGranted > 0;
+            return false;
         }
 
         public static void RefreshInboxNotificationFlag()
@@ -960,14 +954,7 @@ namespace Flipora.Core
 
         private static string BuildDefaultFriendsString()
         {
-            var sb = new System.Text.StringBuilder();
-            for (int i = 0; i < FemaleRoster.Length; i++)
-            {
-                if (i > 0) sb.Append(';');
-                BotProfile p = FemaleRoster[i];
-                sb.Append($"{p.Name}|{p.Level}|{p.RankTitle}|{p.AvatarPath}|1");
-            }
-            return sb.ToString();
+            return string.Empty;
         }
 
         public static bool AddFriend(string name)

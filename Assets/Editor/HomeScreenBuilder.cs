@@ -365,9 +365,9 @@ namespace Flipora.EditorTools
             lvTxt.lineSpacing = -14f;
             lvTxt.outlineWidth = 0.28f;
             lvTxt.outlineColor = new Color32(4, 12, 34, 255);
-            lvTxt.text = "<size=58%><color=#FFD866>LV</color></size>\n<b>12</b>";
+            lvTxt.text = "<size=58%><color=#FFD866>LV</color></size>\n<b>1</b>";
 
-            // Username "Srajan"
+            // Username default placeholder
             GameObject nameGO = new GameObject("Txt_Username", typeof(RectTransform));
             nameGO.layer = 5;
             nameGO.transform.SetParent(profileCard.transform, false);
@@ -377,7 +377,7 @@ namespace Flipora.EditorTools
             nameRt.offsetMin = new Vector2(188f, 4f);
             nameRt.offsetMax = new Vector2(-20f, -10f);
             TextMeshProUGUI nameTxt = CreateArcadeText(nameGO, 30f, FontStyles.Bold, Color.white, TextAlignmentOptions.MidlineLeft);
-            nameTxt.text = "Srajan";
+            nameTxt.text = "Player";
 
             // Cyan XP Progress Bar (RectMask2D + 9-sliced capsule pill so left/right edges never pinch into a needle)
             GameObject xpBg = new GameObject("XP_Bar_BG", typeof(RectTransform), typeof(Image));
@@ -422,14 +422,14 @@ namespace Flipora.EditorTools
             TextMeshProUGUI xpTxt = CreateArcadeText(xpTxtGO, 16f, FontStyles.Bold, Color.white, TextAlignmentOptions.Center);
             xpTxt.outlineWidth = 0.28f;
             xpTxt.outlineColor = new Color32(4, 10, 28, 255);
-            xpTxt.text = "4,200 / 8,000 XP";
+            xpTxt.text = "0 / 2,000 XP";
 
             // Right Cluster: Single Horizontal Row (Coins +, Gems +, Round Bell, Round Settings)
             Button settingsBtn = CreateRoundHeaderUtility(headerGO.transform, "Btn_Settings", new Vector2(-68f, -46f), s_iconSettings, out _);
             Button bellBtn = CreateRoundHeaderUtility(headerGO.transform, "Btn_Notification", new Vector2(-148f, -46f), s_iconBell, out GameObject notifBadge);
 
-            CurrencyPillView gemsPill = CreateHorizontalCurrencyPill(headerGO.transform, "Gems_Pill", new Vector2(-196f, -18f), 192f, s_gemSprite, "350");
-            CurrencyPillView coinsPill = CreateHorizontalCurrencyPill(headerGO.transform, "Coins_Pill", new Vector2(-404f, -18f), 252f, s_coinSprite, "1,24,500");
+            CurrencyPillView gemsPill = CreateHorizontalCurrencyPill(headerGO.transform, "Gems_Pill", new Vector2(-196f, -18f), 192f, s_gemSprite, "25");
+            CurrencyPillView coinsPill = CreateHorizontalCurrencyPill(headerGO.transform, "Coins_Pill", new Vector2(-404f, -18f), 252f, s_coinSprite, "5,000");
 
             SerializedObject soHeader = new SerializedObject(headerView);
             soHeader.FindProperty("_avatarImage").objectReferenceValue = avImg;

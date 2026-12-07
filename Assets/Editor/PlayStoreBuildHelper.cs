@@ -70,13 +70,32 @@ namespace Flipora.EditorTools
         [MenuItem("FLIPORA/Release/Build Play Store AAB")]
         public static void BuildPlayStoreAab()
         {
+            BuildAndroidBinary(asAppBundle: true, outputPath: "Builds/Flipora_PlayStore.aab");
+        }
+
+        [MenuItem("FLIPORA/Release/Build Signed Android APK")]
+        public static void BuildSignedApk()
+        {
+            BuildAndroidBinary(asAppBundle: false, outputPath: "Builds/Flipora_Android.apk");
+        }
+
+        [MenuItem("FLIPORA/Release/Build Both AAB and APK")]
+        public static void BuildPlayStoreAabAndApk()
+        {
+            if (!BuildAndroidBinary(asAppBundle: false, outputPath: "Builds/Flipora_Android.apk")) return;
+            BuildAndroidBinary(asAppBundle: true, outputPath: "Builds/Flipora_PlayStore.aab");
+        }
+
+        private static bool BuildAndroidBinary(bool asAppBundle, string outputPath)
+        {
             if (Application.isPlaying || EditorApplication.isPlayingOrWillChangePlaymode)
             {
-                Debug.LogWarning("[PlayStoreBuildHelper] Exit Play Mode before building Play Store AAB.");
-                return;
+                Debug.LogWarning("[PlayStoreBuildHelper] Exit Play Mode before building Android release.");
+                return false;
             }
 
             ApplyPlayStoreSettings(logResult: true);
+            EditorUserBuildSettings.buildAppBundle = asAppBundle;
 
             if (string.IsNullOrEmpty(PlayerSettings.Android.keystorePass))
             {
@@ -95,8 +114,8 @@ namespace Flipora.EditorTools
             {
                 Debug.LogError(
                     "[PlayStoreBuildHelper] Enter your Keystore & Key Alias passwords in " +
-                    "Project Settings -> Player -> Publishing Settings before building a signed Play Store AAB.");
-                return;
+                    "Project Settings -> Player -> Publishing Settings before building.");
+                return false;
             }
 
             string[] scenes =
@@ -108,7 +127,6 @@ namespace Flipora.EditorTools
             };
 
             Directory.CreateDirectory("Builds");
-            string outputPath = "Builds/Flipora_PlayStore.aab";
 
             var opts = new BuildPlayerOptions
             {
@@ -119,14 +137,16 @@ namespace Flipora.EditorTools
             };
 
             BuildReport report = BuildPipeline.BuildPlayer(opts);
+            EditorUserBuildSettings.buildAppBundle = true;
+
             if (report.summary.result == BuildResult.Succeeded)
             {
-                Debug.Log($"[PlayStoreBuildHelper] AAB build succeeded: {outputPath} ({report.summary.totalSize / (1024f * 1024f):F2} MB)");
+                Debug.Log($"[PlayStoreBuildHelper] Android build succeeded: {outputPath} ({report.summary.totalSize / (1024f * 1024f):F2} MB)");
+                return true;
             }
-            else
-            {
-                Debug.LogError($"[PlayStoreBuildHelper] AAB build failed: {report.summary.result} ({report.summary.totalErrors} error(s))");
-            }
+
+            Debug.LogError($"[PlayStoreBuildHelper] Android build failed: {outputPath} -> {report.summary.result} ({report.summary.totalErrors} error(s))");
+            return false;
         }
     }
 }

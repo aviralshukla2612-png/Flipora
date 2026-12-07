@@ -42,7 +42,7 @@ namespace Flipora.UI.Home
                 Subtitle = "OPEN ARENA",
                 ResourceArtPath = "UI/Cities/City_Practice",
                 EntryCoins = 0,
-                OnlinePlayersLabel = "340 Online",
+                OnlinePlayersLabel = "Practice & Live",
                 AccentColor = new Color(0.36f, 0.72f, 0.96f, 1f),
                 ShowCrown = false,
                 IsEmperorTier = false
@@ -53,7 +53,7 @@ namespace Flipora.UI.Home
                 Subtitle = "INDIA GATE",
                 ResourceArtPath = "UI/Cities/City_Delhi",
                 EntryCoins = 500,
-                OnlinePlayersLabel = "1.9K Online",
+                OnlinePlayersLabel = "500 Coin Entry",
                 AccentColor = new Color(0.98f, 0.66f, 0.16f, 1f),
                 ShowCrown = false,
                 IsEmperorTier = false
@@ -64,7 +64,7 @@ namespace Flipora.UI.Home
                 Subtitle = "TOWER BRIDGE",
                 ResourceArtPath = "UI/Cities/City_London",
                 EntryCoins = 2500,
-                OnlinePlayersLabel = "2.4K Online",
+                OnlinePlayersLabel = "2,500 Coin Entry",
                 AccentColor = new Color(0.94f, 0.78f, 0.28f, 1f),
                 ShowCrown = true,
                 IsEmperorTier = false
@@ -75,7 +75,7 @@ namespace Flipora.UI.Home
                 Subtitle = "MIDNIGHT EIFFEL",
                 ResourceArtPath = "UI/Cities/City_Paris",
                 EntryCoins = 10000,
-                OnlinePlayersLabel = "1.8K Online",
+                OnlinePlayersLabel = "10,000 Coin Entry",
                 AccentColor = new Color(0.74f, 0.44f, 1f, 1f),
                 ShowCrown = true,
                 IsEmperorTier = false
@@ -86,7 +86,7 @@ namespace Flipora.UI.Home
                 Subtitle = "ROYAL SKYLINE",
                 ResourceArtPath = "UI/Cities/City_Dubai",
                 EntryCoins = 25000,
-                OnlinePlayersLabel = "1.2K Online",
+                OnlinePlayersLabel = "25,000 Coin Entry",
                 AccentColor = new Color(0.14f, 0.86f, 0.54f, 1f),
                 ShowCrown = true,
                 IsEmperorTier = false
@@ -97,7 +97,7 @@ namespace Flipora.UI.Home
                 Subtitle = "NEON STRIP",
                 ResourceArtPath = "UI/Cities/City_Vegas",
                 EntryCoins = 50000,
-                OnlinePlayersLabel = "920 Online",
+                OnlinePlayersLabel = "50,000 Coin Entry",
                 AccentColor = new Color(0.98f, 0.36f, 0.82f, 1f),
                 ShowCrown = true,
                 IsEmperorTier = false
@@ -108,7 +108,7 @@ namespace Flipora.UI.Home
                 Subtitle = "1 LAKH EMPEROR",
                 ResourceArtPath = "UI/Cities/City_MonteCarlo",
                 EntryCoins = 100000,
-                OnlinePlayersLabel = "680 High Rollers",
+                OnlinePlayersLabel = "1 Lakh High Roller",
                 AccentColor = new Color(1.00f, 0.78f, 0.24f, 1f),
                 ShowCrown = true,
                 IsEmperorTier = true

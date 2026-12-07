@@ -309,7 +309,7 @@ namespace Flipora.EditorTools
             ctRt.anchorMin = Vector2.zero; ctRt.anchorMax = Vector2.one;
             ctRt.offsetMin = new Vector2(48f, 2f); ctRt.offsetMax = new Vector2(-14f, -2f);
             TextMeshProUGUI coinsTmp = CreateTextMeshPro(cTxtGo);
-            coinsTmp.text = "1,24,500";
+            coinsTmp.text = "5,000";
             coinsTmp.fontSize = 22f; coinsTmp.fontStyle = FontStyles.Bold;
             coinsTmp.color = Color.white; coinsTmp.alignment = TextAlignmentOptions.Center;
 
@@ -354,7 +354,7 @@ namespace Flipora.EditorTools
             PlayerSeatHUDView seatTop = CreateOpponentSeat(tableContainer.transform, "Seat_Top_Aanya", "Aanya", 0, new Vector2(0f, 296f), colGold, s_avatarAanya, s_crownGold);
             PlayerSeatHUDView seatLeft = CreateOpponentSeat(tableContainer.transform, "Seat_Left_Kiara", "Kiara", 0, new Vector2(-650f, 28f), colGold, s_avatarKiara);
             PlayerSeatHUDView seatRight = CreateOpponentSeat(tableContainer.transform, "Seat_Right_Meera", "Meera", 0, new Vector2(650f, 28f), colGold, s_avatarMeera);
-            PlayerSeatHUDView seatBottom = CreateOpponentSeat(tableContainer.transform, "Seat_Bottom_Srajan", "Srajan (You)", 0, new Vector2(-760f, -380f), colGold, s_avatarSrajan, null, isHuman: true);
+            PlayerSeatHUDView seatBottom = CreateOpponentSeat(tableContainer.transform, "Seat_Bottom_Srajan", "Player (You)", 0, new Vector2(-760f, -380f), colGold, s_avatarSrajan, null, isHuman: true);
 
             // 5. Central Play Zone (3D FLIPORA Stack + Illuminated Discard + Curved Turn Arrows)
             CentralPlayZoneView playZoneView = CreateCentralPlayZone(tableContainer.transform, colCardRed, colGold, colNavy);

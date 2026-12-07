@@ -1878,12 +1878,12 @@ namespace Flipora.UI.Home
 
             CreateTwoColumnContainers(stage, 0.45f, out Transform leftCol, out Transform rightCol);
 
-            // LEFT PANEL: GRAND PRIX PODIUM (#2 Aanya, #1 Srajan Crowned, #3 Kiara)
+            // LEFT PANEL: GRAND PRIX PODIUM (Dynamic Player Season Score)
             GameObject gPanel = CreateCard(leftCol, "GrandPrix_Panel", FliporaPremiumSkin.CardStyle.NavyGold);
             Stretch(gPanel.GetComponent<RectTransform>(), 0f, 0f);
             AddSpotlight(gPanel.transform, new Vector2(0.5f, 0.62f), new Vector2(600f, 460f), new Color(1f, 0.84f, 0.30f, 0.28f));
 
-            var gpTitle = CreateLabel(gPanel.transform, "GRAND PRIX • SEASON #12", 28f, GoldBright, FontStyles.Bold, TextAlignmentOptions.Center);
+            var gpTitle = CreateLabel(gPanel.transform, "GRAND PRIX • LIVE SEASON", 28f, GoldBright, FontStyles.Bold, TextAlignmentOptions.Center);
             SetRect(gpTitle.rectTransform, 0f, 1f, 1f, 1f, 20f, -68f, -44f, -16f);
 
             Sprite trophyIco = FliporaPremiumSkin.LoadSpriteSafe("UI/Icons/Icon_Trophy_Gold");
@@ -1902,12 +1902,23 @@ namespace Flipora.UI.Home
 
             // Connected 3-Tier Podium ranked dynamically against season scores along shared y=274 floor
             const float floorY = 274f;
+            var friendsPool = GameModeContext.GetFriends();
             var podiumPool = new List<(string name, int avatarIdx, int pts)>
             {
-                (GameModeContext.FemaleRoster[0].Name, 1, 1450),
-                (GameModeContext.FemaleRoster[1].Name, 2, 1120),
-                (GameModeContext.Username, 0, GameModeContext.TournamentPoints)
+                (GameModeContext.Username, GameModeContext.SelectedAvatarIndex, GameModeContext.TournamentPoints)
             };
+            if (friendsPool.Count > 0)
+            {
+                for (int i = 0; i < friendsPool.Count && podiumPool.Count < 3; i++)
+                {
+                    podiumPool.Add((friendsPool[i].Name, i + 1, 0));
+                }
+            }
+            while (podiumPool.Count < 3)
+            {
+                int slot = podiumPool.Count;
+                podiumPool.Add((GameModeContext.FemaleRoster[slot % GameModeContext.FemaleRoster.Length].Name, slot + 1, 0));
+            }
             podiumPool.Sort((a, b) => b.pts.CompareTo(a.pts));
             BuildMiniPodiumColumn(gPanel.transform, "#2", podiumPool[1].name, podiumPool[1].avatarIdx, 0.21f, floorY, 122f, 146f, isWinner: false);
             BuildMiniPodiumColumn(gPanel.transform, "#3", podiumPool[2].name, podiumPool[2].avatarIdx, 0.79f, floorY, 118f, 122f, isWinner: false);
@@ -1988,7 +1999,23 @@ namespace Flipora.UI.Home
                     UnityEngine.Object.Destroy(scrollContent.GetChild(i).gameObject);
 
                 var current = GameModeContext.GetFriends();
-                fHdr.text = $"ONLINE FRIENDS  •  {current.Count} READY";
+                fHdr.text = current.Count > 0 ? $"FRIENDS  •  {current.Count} ADDED" : "FRIENDS LIST  •  0 ADDED";
+
+                if (current.Count == 0)
+                {
+                    GameObject emptyCard = CreateCard(scrollContent, "Friends_EmptyState", FliporaPremiumSkin.CardStyle.NavyGold);
+                    LayoutElement ele = emptyCard.AddComponent<LayoutElement>();
+                    ele.preferredHeight = 220f; ele.minHeight = 220f;
+                    var emptyTitle = CreateLabel(emptyCard.transform, "NO FRIENDS ADDED YET", 26f, GoldBright, FontStyles.Bold, TextAlignmentOptions.Center);
+                    SetRect(emptyTitle.rectTransform, 0f, 0.52f, 1f, 0.88f, 24f, 0f, -24f, 0f);
+                    var emptySub = CreateLabel(
+                        emptyCard.transform,
+                        $"Your Player Tag: {GameModeContext.PlayerTag}\nAdd friends by name below or host a Private Room!",
+                        20f, new Color(0.84f, 0.91f, 1f, 0.92f), FontStyles.Normal, TextAlignmentOptions.Center);
+                    emptySub.textWrappingMode = TextWrappingModes.Normal;
+                    SetRect(emptySub.rectTransform, 0f, 0.14f, 1f, 0.56f, 28f, 0f, -28f, 0f);
+                    return;
+                }
 
                 foreach (var friend in current)
                 {
@@ -2192,9 +2219,8 @@ namespace Flipora.UI.Home
             GameObject vault = CreateCard(stage, "Inbox_Vault", FliporaPremiumSkin.CardStyle.GlassSapphire);
             SetRect(vault.GetComponent<RectTransform>(), 0f, 0f, 1f, 1f, 0f, 10f, 0f, -56f);
 
-            var actionBtns = new List<Button>();
             Button claimAllBtn = FliporaPremiumSkin.CreateBeveledButton(
-                stage, initialUnclaimed > 0 ? "CLAIM ALL" : "ALL CLAIMED",
+                stage, initialUnclaimed > 0 ? "CLAIM ALL" : "UP TO DATE",
                 initialUnclaimed > 0 ? FliporaPremiumSkin.BtnStyle.Emerald : FliporaPremiumSkin.BtnStyle.DarkSlate,
                 240f, 60f, 22f, null).GetComponent<Button>();
             claimAllBtn.interactable = initialUnclaimed > 0;
@@ -2210,96 +2236,43 @@ namespace Flipora.UI.Home
             vlg.spacing = 20f; vlg.childControlWidth = true; vlg.childControlHeight = true;
             vlg.childForceExpandWidth = true; vlg.childForceExpandHeight = true;
 
-            void MarkClaimedVisual(Button targetBtn)
-            {
-                if (targetBtn == null) return;
-                targetBtn.interactable = false;
-                targetBtn.GetComponent<Image>().sprite = FliporaPremiumSkin.GetGlossyButtonSprite(FliporaPremiumSkin.BtnStyle.DarkSlate);
-                var t = targetBtn.GetComponentInChildren<TextMeshProUGUI>();
-                if (t != null) t.text = "CLAIMED";
-            }
-
             void RefreshClaimAllVisual()
             {
                 if (GameModeContext.UnclaimedInboxRewardCount > 0) return;
                 claimAllBtn.interactable = false;
                 claimAllBtn.GetComponent<Image>().sprite = FliporaPremiumSkin.GetGlossyButtonSprite(FliporaPremiumSkin.BtnStyle.DarkSlate);
                 var ct = claimAllBtn.GetComponentInChildren<TextMeshProUGUI>();
-                if (ct != null) ct.text = "ALL CLAIMED";
+                if (ct != null) ct.text = "UP TO DATE";
             }
 
-            bool seasonClaimed = GameModeContext.IsInboxSeasonClaimed;
             Button b1 = CreateInboxActionRow(
                 rowsStack.transform,
-                "SEASON REWARD • +5,000 COINS",
-                "Weekly Welcome Bonus",
-                seasonClaimed ? "CLAIMED" : "CLAIM",
-                seasonClaimed ? FliporaPremiumSkin.BtnStyle.DarkSlate : FliporaPremiumSkin.BtnStyle.Emerald,
+                "STARTER WALLET ACTIVE",
+                "5,000 Coins & 25 Gems Ready to Play",
+                "OK",
+                FliporaPremiumSkin.BtnStyle.Blue,
                 "UI/Icons/Icon_Gift_Box",
                 () =>
                 {
-                    if (GameModeContext.TryClaimInboxSeasonReward())
-                    {
-                        PlayCoinCascade();
-                        if (coinsTxt != null) coinsTxt.text = GameModeContext.FormatIndianCoins(GameModeContext.Coins);
-                        onWalletUpdated?.Invoke();
-                    }
-                    RefreshClaimAllVisual();
+                    GameModeContext.HasUnreadNotifications = false;
                     onMarkedRead?.Invoke();
+                    HomeLobbyModals.CloseActiveModal();
                 });
-            if (seasonClaimed) MarkClaimedVisual(b1);
 
-            Button b2 = CreateInboxActionRow(rowsStack.transform, "AANYA • 1v1 DUEL INVITE", "Monte Carlo Table • Ready Anytime", "JOIN", FliporaPremiumSkin.BtnStyle.Blue, "UI/Avatars/Avatar_Aanya", () =>
-            {
-                GameModeContext.HasUnreadNotifications = false;
-                onMarkedRead?.Invoke();
-                ShowTournamentPage(parent, null, onWalletUpdated);
-            });
-            Button b3 = CreateInboxActionRow(rowsStack.transform, "MONTE CARLO ARENA", "High Stakes 1,00,000 Coin Table", "PLAY", FliporaPremiumSkin.BtnStyle.Gold, "UI/GameUI/Sprite_Gold_Ticket", () =>
+            Button b2 = CreateInboxActionRow(rowsStack.transform, "ONLINE MATCHMAKING", "Play Classic 4P, 1v1 Duel & Team 2v2", "JOIN", FliporaPremiumSkin.BtnStyle.Emerald, "UI/Icons/Icon_Cards_Arcade", () =>
             {
                 GameModeContext.HasUnreadNotifications = false;
                 onMarkedRead?.Invoke();
                 HomeLobbyModals.CloseActiveModal();
             });
-
-            bool streakClaimed = GameModeContext.IsInboxStreakClaimed;
-            Button b4 = CreateInboxActionRow(
-                rowsStack.transform,
-                "WELCOME BONUS • +25 GEMS",
-                "Royal Vault Starter Gift",
-                streakClaimed ? "CLAIMED" : "CLAIM",
-                streakClaimed ? FliporaPremiumSkin.BtnStyle.DarkSlate : FliporaPremiumSkin.BtnStyle.Emerald,
-                "UI/Icons/Sprite_Gem",
-                () =>
-                {
-                    if (GameModeContext.TryClaimInboxStreakReward())
-                    {
-                        PlayCoinCascade();
-                        if (gemsTxt != null) gemsTxt.text = $"{GameModeContext.Gems:N0}";
-                        onWalletUpdated?.Invoke();
-                    }
-                    RefreshClaimAllVisual();
-                    onMarkedRead?.Invoke();
-                });
-            if (streakClaimed) MarkClaimedVisual(b4);
-
-            actionBtns.Add(b1); actionBtns.Add(b4);
-            claimAllBtn.onClick.AddListener(() =>
+            Button b3 = CreateInboxActionRow(rowsStack.transform, "DAILY STREAK & QUESTS", "Earn Extra Coins by Winning Matches", "OPEN", FliporaPremiumSkin.BtnStyle.Gold, "UI/Icons/Icon_Quests_Board", () =>
             {
-                if (GameModeContext.TryClaimAllInboxRewards(out _, out _))
-                {
-                    PlayCoinCascade();
-                }
-                if (coinsTxt != null) coinsTxt.text = GameModeContext.FormatIndianCoins(GameModeContext.Coins);
-                if (gemsTxt != null) gemsTxt.text = $"{GameModeContext.Gems:N0}";
-                foreach (var ab in actionBtns)
-                {
-                    MarkClaimedVisual(ab);
-                }
-                RefreshClaimAllVisual();
-                onWalletUpdated?.Invoke();
+                GameModeContext.HasUnreadNotifications = false;
                 onMarkedRead?.Invoke();
+                ShowRewardsPage(parent, onWalletUpdated);
             });
+            RefreshClaimAllVisual();
+            onMarkedRead?.Invoke();
 
             HomeLobbyModals.RegisterExternalActiveModal(root);
         }
@@ -2409,9 +2382,12 @@ namespace Flipora.UI.Home
 
             bool onlineConnected = FliporaOnlineClient.Instance != null && FliporaOnlineClient.Instance.IsConnected;
             int onlinePlayers = FliporaOnlineClient.Instance != null ? Mathf.Max(1, FliporaOnlineClient.Instance.OnlinePlayersCount) : 0;
+            string accountPart = GameModeContext.IsSignedInWithGoogle
+                ? $"GOOGLE: {GameModeContext.GoogleEmail}  •  "
+                : "GUEST PROFILE  •  ";
             string statusLine = onlineConnected
-                ? $"MULTIPLAYER LIVE  •  {onlinePlayers} PLAYERS ONLINE"
-                : "GLOBAL MATCHMAKING READY";
+                ? $"{accountPart}{onlinePlayers} ONLINE"
+                : $"{accountPart}GLOBAL MATCHMAKING READY";
             Color statusCol = onlineConnected ? EmeraldGlow : CyanAccent;
             var pStatLbl = CreateLabel(profileRow.transform, statusLine, 16f, statusCol, FontStyles.Bold, TextAlignmentOptions.MidlineLeft);
             SetRect(pStatLbl.rectTransform, 0f, 0.14f, 1f, 0.52f, 134f, 0f, -18f, 0f);
