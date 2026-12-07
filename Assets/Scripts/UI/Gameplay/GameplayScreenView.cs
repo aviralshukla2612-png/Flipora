@@ -504,7 +504,7 @@ namespace Flipora.UI.Gameplay
                     ? "CLASSIC 4P"
                     : GameModeContext.ModeDisplayName.ToUpperInvariant();
                 _modePillText.text = pot > 0
-                    ? $"{arena} • POT\n<color=#FFE048>{GameModeContext.FormatIndianCoins(pot)}</color>"
+                    ? $"{arena} • PRIZE\n<color=#FFE048>{GameModeContext.FormatIndianCoins(pot)}</color>"
                     : arena;
             }
 
@@ -967,7 +967,7 @@ namespace Flipora.UI.Gameplay
                     ? "CLASSIC 4P"
                     : GameModeContext.ModeDisplayName.ToUpperInvariant();
                 _modePillText.text = pot > 0
-                    ? $"{arena} • POT\n<color=#FFE048>{GameModeContext.FormatIndianCoins(pot)}</color>"
+                    ? $"{arena} • PRIZE\n<color=#FFE048>{GameModeContext.FormatIndianCoins(pot)}</color>"
                     : arena;
             }
 

@@ -74,7 +74,7 @@ namespace Flipora.Core
             new BotProfile { Name = "Ananya", Level = 18, RankTitle = "Grandmaster",    AvatarPath = "UI/Avatars/Avatar_Ananya" },
             new BotProfile { Name = "Diya",   Level = 14, RankTitle = "Midnight Charm", AvatarPath = "UI/Avatars/Avatar_Diya" },
             new BotProfile { Name = "Sana",   Level = 16, RankTitle = "Lucknow Pearl",  AvatarPath = "UI/Avatars/Avatar_Sana" },
-            new BotProfile { Name = "Kavya",  Level = 13, RankTitle = "High Roller",    AvatarPath = "UI/Avatars/Avatar_Kavya" },
+            new BotProfile { Name = "Kavya",  Level = 13, RankTitle = "Card Strategist", AvatarPath = "UI/Avatars/Avatar_Kavya" },
             new BotProfile { Name = "Tara",   Level = 15, RankTitle = "Golden Muse",    AvatarPath = "UI/Avatars/Avatar_Tara" },
             new BotProfile { Name = "Ishita", Level = 17, RankTitle = "Royal Ace",      AvatarPath = "UI/Avatars/Avatar_Ishita" }
         };
@@ -404,7 +404,7 @@ namespace Flipora.Core
             }
             if (level >= 18) return "Grandmaster";
             if (level >= 15) return "Royal Diamond";
-            if (level >= 12) return "High Roller";
+            if (level >= 12) return "Royal Champion";
             return "Challenger";
         }
 

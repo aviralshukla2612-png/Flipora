@@ -108,7 +108,7 @@ namespace Flipora.UI.Home
                 Subtitle = "1 LAKH EMPEROR",
                 ResourceArtPath = "UI/Cities/City_MonteCarlo",
                 EntryCoins = 100000,
-                OnlinePlayersLabel = "1 Lakh High Roller",
+                OnlinePlayersLabel = "1 Lakh Grand Tour",
                 AccentColor = new Color(1.00f, 0.78f, 0.24f, 1f),
                 ShowCrown = true,
                 IsEmperorTier = true
@@ -563,7 +563,7 @@ namespace Flipora.UI.Home
                 // Entry / Pot Plaque
                 int prize = tier.EntryCoins > 0 ? tier.EntryCoins * mult : 200;
                 string entryStr = tier.EntryCoins > 0
-                    ? $"{GameModeContext.FormatIndianCoins(tier.EntryCoins)} ENTRY • {GameModeContext.FormatIndianCoins(prize)} POT"
+                    ? $"{GameModeContext.FormatIndianCoins(tier.EntryCoins)} ENTRY • {GameModeContext.FormatIndianCoins(prize)} PRIZE"
                     : "CASUAL • WIN +200 COINS";
 
                 GameObject plaque = new GameObject("Entry_Pot_Plaque", typeof(RectTransform), typeof(Image));
@@ -1080,7 +1080,7 @@ namespace Flipora.UI.Home
                     int onCount = client != null ? Mathf.Max(1, client.OnlinePlayersCount) : 1;
                     int secLeft = Mathf.CeilToInt(Mathf.Max(0f, onlineSearchTimeoutSec - postConnectElapsed));
                     statusTmp.color = new Color(0.55f, 1f, 0.72f);
-                    statusTmp.text = $"SEARCHING PLAYERS IN {cityName} ({secLeft}s){ellipsis}\nPOT: {GameModeContext.FormatIndianCoins(winPot)} COINS  •  {onCount} ONLINE";
+                    statusTmp.text = $"SEARCHING PLAYERS IN {cityName} ({secLeft}s){ellipsis}\nPRIZE: {GameModeContext.FormatIndianCoins(winPot)} COINS  •  {onCount} ONLINE";
                     string who = string.IsNullOrEmpty(_queuePlayersSummary) ? "Finding players..." : _queuePlayersSummary;
                     playersTmp.text = $"PLAYERS IN QUEUE: {Mathf.Max(1, _queueSize)} / {targetPlayers}  ({who})";
                     if (postConnectElapsed >= onlineSearchTimeoutSec)
@@ -1199,7 +1199,7 @@ namespace Flipora.UI.Home
             hdrImg.type = Image.Type.Sliced;
             hdrImg.raycastTarget = false;
             string hdrText = onlineMode
-                ? $"1v1 MATCHMAKING  •  {cityName}  •  POT {GameModeContext.FormatIndianCoins(winPot)}"
+                ? $"1v1 MATCHMAKING  •  {cityName}  •  PRIZE {GameModeContext.FormatIndianCoins(winPot)}"
                 : $"1v1 ARENA  •  {cityName}";
             var hdrTmp = CreateText(hdrObj.transform, hdrText, 23f, FliporaLandscapeKit.GoldAccent, FontStyles.Bold);
             hdrTmp.enableAutoSizing = true; hdrTmp.fontSizeMin = 15f; hdrTmp.fontSizeMax = 24f;

@@ -194,25 +194,25 @@ namespace Flipora.UI.Gameplay
             if (isMultiPlayerFFA)
             {
                 prizeStr = GameModeContext.EntryFee > 0
-                    ? $"{totalCount}P BATTLE CLASH  •  POT: +{winPrize:N0} COINS"
-                    : $"{totalCount}P FREE-FOR-ALL  •  POT: +{winPrize:N0}";
+                    ? $"{totalCount}P BATTLE CLASH  •  PRIZE: +{winPrize:N0} COINS"
+                    : $"{totalCount}P FREE-FOR-ALL  •  PRIZE: +{winPrize:N0}";
             }
             else if (isFourWayFFA)
             {
                 prizeStr = GameModeContext.EntryFee > 0
-                    ? $"4P FREE-FOR-ALL  •  POT: +{winPrize:N0} COINS"
-                    : $"CLASSIC 4P FREE-FOR-ALL  •  POT: +{winPrize:N0}";
+                    ? $"4P FREE-FOR-ALL  •  PRIZE: +{winPrize:N0} COINS"
+                    : $"CLASSIC 4P FREE-FOR-ALL  •  PRIZE: +{winPrize:N0}";
             }
             else if (isThreeWayFFA)
             {
                 prizeStr = GameModeContext.EntryFee > 0
-                    ? $"3P FREE-FOR-ALL  •  POT: +{winPrize:N0} COINS"
-                    : $"3P FREE-FOR-ALL  •  POT: +{winPrize:N0}";
+                    ? $"3P FREE-FOR-ALL  •  PRIZE: +{winPrize:N0} COINS"
+                    : $"3P FREE-FOR-ALL  •  PRIZE: +{winPrize:N0}";
             }
             else
             {
                 prizeStr = GameModeContext.EntryFee > 0
-                    ? $"ONLINE MATCH FOUND  •  POT: +{winPrize:N0} COINS"
+                    ? $"ONLINE MATCH FOUND  •  PRIZE: +{winPrize:N0} COINS"
                     : $"{GameModeContext.ModeDisplayName.ToUpper()}  •  REWARD: +{winPrize:N0}";
             }
 
@@ -1857,9 +1857,9 @@ namespace Flipora.UI.Gameplay
                 ribImg.color = Color.white;
             }
 
-            // 6. Top Integrated Gold Crest Caption ("PRIZE POT") aligned inside upper gold lip
+            // 6. Top Integrated Gold Crest Caption ("MATCH PRIZE") aligned inside upper gold lip
             float hdrFont = size.x >= 430f ? 17f : 14f;
-            TextMeshProUGUI subLbl = CreateLabel(ribbonObj.transform, "PRIZE POT", hdrFont, new Color(0.24f, 0.09f, 0.01f, 1f));
+            TextMeshProUGUI subLbl = CreateLabel(ribbonObj.transform, "MATCH PRIZE", hdrFont, new Color(0.24f, 0.09f, 0.01f, 1f));
             RectTransform subRt = subLbl.rectTransform;
             subRt.anchorMin = new Vector2(0.34f, 0.77f);
             subRt.anchorMax = new Vector2(0.66f, 0.95f);

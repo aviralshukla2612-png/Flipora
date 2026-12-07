@@ -234,7 +234,7 @@ namespace Flipora.UI.Auth
                 "FLIPORA Terms of Service\n\n" +
                 "• License & Fair Play: FLIPORA is provided for personal entertainment. Automated bots/exploits against other players are prohibited.\n" +
                 "• Virtual Currency: Coins, Gems, Arena Stamps, and Leaderboard points are virtual game items only with no cash or real-world value.\n" +
-                "• Content & Age Notice: Card tables use simulated wager themes purely for virtual scoring.\n" +
+                "• Fair Scoring Notice: Virtual Coins and Gems are used purely for in-game match entry and tournament scoring with zero monetary value.\n" +
                 "• Availability: Online multiplayer features require an active network server; single-player and local bot tables remain playable offline.";
 
             void ApplyTab(bool privacy)

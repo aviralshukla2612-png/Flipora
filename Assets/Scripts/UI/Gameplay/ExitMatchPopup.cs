@@ -51,7 +51,7 @@ namespace Flipora.UI.Gameplay
                 else
                 {
                     _messageText.text = GameModeContext.EntryFee > 0
-                        ? $"Leaving now forfeits your {GameModeContext.EntryFee:N0} Coin stake.\nFinish to win +{GameModeContext.GetWinCoinPrize():N0} Coins!"
+                        ? $"Leaving now forfeits your {GameModeContext.EntryFee:N0} Coin entry.\nFinish to win +{GameModeContext.GetWinCoinPrize():N0} Coins!"
                         : "Return to the Main Menu anytime,\nor restart the table with a fresh deal.";
                 }
             }
@@ -237,7 +237,7 @@ namespace Flipora.UI.Gameplay
             TextMeshProUGUI msgTxt = ConfigureTmp(msgGO, 30f, FontStyles.Bold, new Color(0.92f, 0.96f, 1f), TextAlignmentOptions.Center, false);
             msgTxt.textWrappingMode = TextWrappingModes.Normal;
             msgTxt.lineSpacing = 12f;
-            msgTxt.text = $"Mode: {Flipora.Core.GameModeContext.ModeDisplayName}  •  Win Pot: {Flipora.Core.GameModeContext.FormatIndianCoins(Flipora.Core.GameModeContext.GetWinCoinPrize())} Coins\nReturn to the Main Menu anytime, or restart with a fresh deal.";
+            msgTxt.text = $"Mode: {Flipora.Core.GameModeContext.ModeDisplayName}  •  Win Prize: {Flipora.Core.GameModeContext.FormatIndianCoins(Flipora.Core.GameModeContext.GetWinCoinPrize())} Coins\nReturn to the Main Menu anytime, or restart with a fresh deal.";
 
             // Spacious Sculpted Full-Page Action Buttons
             Button resumeBtn = CreateArcadeActionButton(cardObj.transform, "Btn_Resume", "RESUME GAME", new Vector2(0f, -1040f), FliporaPremiumSkin.GetGlossyButtonSprite(FliporaPremiumSkin.BtnStyle.Emerald));

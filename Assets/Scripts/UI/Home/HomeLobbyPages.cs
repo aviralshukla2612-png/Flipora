@@ -578,7 +578,7 @@ namespace Flipora.UI.Home
 
             GameObject d7SubPill = CreateCard(d7Card.transform, "D7JackpotPill", FliporaPremiumSkin.CardStyle.RecessedWell);
             SetRect(d7SubPill.GetComponent<RectTransform>(), 0.08f, 1f, 0.92f, 1f, 0f, -92f, 0f, -58f);
-            var d7SubTxt = CreateLabel(d7SubPill.transform, "GRAND JACKPOT", 14f, GoldBright, FontStyles.Bold, TextAlignmentOptions.Center);
+            var d7SubTxt = CreateLabel(d7SubPill.transform, "MEGA REWARD", 14f, GoldBright, FontStyles.Bold, TextAlignmentOptions.Center);
             Stretch(d7SubTxt.rectTransform, 6f, 2f);
 
             // Layered Coin Hoard + Gem Cluster + Huge Centerpiece Jeweled Chest (eliminates blank space!)
